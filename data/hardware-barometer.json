@@ -1,18 +1,18 @@
 {
-  "snapshot_date": "2026-10-19",
+  "snapshot_date": "2026-11-09",
   "version": 2,
   "name_de": "Consumer Hardwarekosten-Druckindex",
   "name_en": "Consumer Hardware Cost Pressure Index",
   "short_name": "CHPI",
-  "status": "acute_pressure",
+  "status": "rising_pressure",
   "score_type": "provisional_backcast",
-  "score": 82,
+  "score": 77.3,
   "weighted_coverage": 0.895,
   "confidence": "medium",
   "retail_grade": false,
   "history_file": "hardware-history.json",
-  "summary_de": "CHPI 82,0: akuter Preisdruck bei mittlerer Konfidenz. Der aktuelle Geizhals-Snapshot umfasst 39 von 40 bepreisten Produkten. Retail bleibt nach 12 selbst archivierten Wochen L1; zur L2-Mindestdauer fehlt noch eine Woche und die Revisionsstabilitaet muss kalibriert werden.",
-  "summary_en": "CHPI 82.0: acute price pressure at medium confidence. The current Geizhals snapshot covers 39 of 40 priced products. Retail remains L1 after 12 self-archived weeks; one more week is needed for the L2 minimum duration and revision stability must still be calibrated.",
+  "summary_de": "CHPI 77,3: steigender Preisdruck bei mittlerer Konfidenz. September ist der letzte vollstaendig bewertbare Monat. Retail ist auf L2 kalibriert; fuer den 9. November fehlt mangels verbundener Browsererfassung ein neuer Geizhals-Wochensnapshot.",
+  "summary_en": "CHPI 77.3: rising price pressure at medium confidence. September is the latest fully scorable month. Retail is calibrated at L2; a new Geizhals weekly snapshot for 9 November is missing because no connected browser capture was available.",
   "purpose_de": "Misst den Preisdruck, den private Kaeufer bei GPUs, CPUs, Arbeitsspeicher und SSDs in den kommenden Wochen und Monaten erwarten koennen.",
   "purpose_en": "Measures the price pressure private buyers may face for GPUs, CPUs, memory and SSDs over the coming weeks and months.",
   "scale": {
@@ -79,7 +79,7 @@
       "label_en": "Observed consumer prices",
       "weight": 0.35,
       "coverage": 1,
-      "current_score": 91.7,
+      "current_score": 91.2,
       "status": "tracked",
       "definition_de": "Der aktuelle Score verwendet weiterhin den gleichgewichteten Sechsmonats-Preistrend von BLS und Eurostat. Der 365-Tage-Geizhals-Backfill fuer 40 feste MPNs ist nun gegen 13 selbst archivierte Wochen kalibriert; 6,2 % der 387 vergleichbaren Preise weichen um mehr als 5 % ab. Direkte Retail-Gewichtung folgt erst nach Erreichen von L3.",
       "definition_en": "The current score continues to use the equal-weight six-month BLS and Eurostat price trend. The 365-day Geizhals backfill for 40 fixed MPNs is now calibrated against 13 self-archived weeks; 6.2% of 387 comparable prices differ by more than 5%. Direct retail weighting starts only after L3 is reached."
@@ -101,7 +101,7 @@
       "label_en": "Upstream memory & manufacturing",
       "weight": 0.25,
       "coverage": 0.9,
-      "current_score": 61.2,
+      "current_score": 54,
       "status": "tracked",
       "definition_de": "Gleichgewichteter Mix aus dem amtlichen BLS-Erzeugerpreisindex fuer Halbleiter und quartalsweisen DRAM-/NAND-Vertragspreis-Mittelpunkten von TrendForce. Forecasts und breitere Speicherklassen werden als Proxy markiert.",
       "definition_en": "Equal-weight mix of the official BLS producer-price index for semiconductors and quarterly DRAM/NAND contract-price midpoints from TrendForce. Forecasts and broader memory categories are marked as proxies."
@@ -123,7 +123,7 @@
       "label_en": "FX, trade & product cycle",
       "weight": 0.15,
       "coverage": 1,
-      "current_score": 69.9,
+      "current_score": 53.9,
       "status": "tracked",
       "definition_de": "Sechsmonatsveraenderung der Eurokosten eines US-Dollars auf Basis des monatlichen ECB-Referenzkurses. Zoelle, Steuern und Produktzyklen bleiben sichtbare Kontrollluecken und Guardrails.",
       "definition_en": "Six-month change in the euro cost of one U.S. dollar based on the monthly ECB reference rate. Tariffs, taxes and product cycles remain visible control gaps and guardrails."
@@ -233,7 +233,7 @@
       "title": "How BLS measures price change for computers and peripherals",
       "url": "https://www.bls.gov/cpi/factsheets/personal-computers.htm",
       "use_for": "Qualitaetsbereinigter offizieller Kontrollindex fuer Computerpreise",
-      "last_checked": "2026-09-22"
+      "last_checked": "2026-11-09"
     },
     {
       "id": "eurostat-hicp-computers",
@@ -242,7 +242,7 @@
       "title": "HICP ECOICOP v2 monthly index for personal computers",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
       "use_for": "Direkt beobachteter Personal-Computer-Preisindex fuer den Euroraum",
-      "last_checked": "2026-09-22"
+      "last_checked": "2026-11-09"
     },
     {
       "id": "bls-semiconductor-ppi",
@@ -251,7 +251,7 @@
       "title": "PPI industry series: Semiconductor and related device manufacturing",
       "url": "https://www.bls.gov/ppi/data-retrieval-guide/home.htm",
       "use_for": "Amtlicher breiter Upstream-Preisproxy fuer die Halbleiterfertigung",
-      "last_checked": "2026-09-22"
+      "last_checked": "2026-11-09"
     },
     {
       "id": "sec-xbrl-companyfacts",
@@ -269,7 +269,7 @@
       "title": "Monthly US dollar / euro reference rate",
       "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
       "use_for": "Wechselkursbedingter Importkostendruck fuer in USD gehandelte Hardware",
-      "last_checked": "2026-09-22"
+      "last_checked": "2026-11-09"
     },
     {
       "id": "geizhals-public-price-history",
@@ -556,6 +556,32 @@
       "interpretation_en": "Broad direct consumer-price-pressure signal. The single-offer RTX 5090 effect persists; retail remains outside monthly CHPI weighting until L2 maturity.",
       "source_url": "https://geizhals.de/wishlists/5081030",
       "grade": "B"
+    },
+    {
+      "id": "google-wyoming-2026-11-05",
+      "date": "2026-11-05",
+      "direction": "demand_up",
+      "title_de": "Google uebernimmt 1,8-GW-Wyoming-Standort",
+      "title_en": "Google takes over 1.8GW Wyoming site",
+      "reading_de": "Google kuendigt 17 Mrd. USD fuer sein erstes Wyoming-Rechenzentrum an und uebernimmt den von Crusoe vorentwickelten 1,8-GW-Standort.",
+      "reading_en": "Google announces USD 17bn for its first Wyoming data center and acquires the 1.8GW site pre-developed by Crusoe.",
+      "interpretation_de": "Sehr grosses Standort- und Nachfragesignal; Bau- und Betriebsmeilensteine fehlen noch und es ist kein direkter Consumer-Preisbeleg.",
+      "interpretation_en": "Very large site and demand signal; construction and operating milestones are still missing and it is not direct consumer-price evidence.",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "grade": "A"
+    },
+    {
+      "id": "drax-yorkshire-2026-11-03",
+      "date": "2026-11-03",
+      "direction": "demand_up",
+      "title_de": "Drax und Brookfield planen 100-MW-Startphase",
+      "title_en": "Drax and Brookfield plan 100MW first phase",
+      "reading_de": "Phase 1 soll bis zu 100 MW ab Q1 2028 liefern; Planung, Netzfreigabe, Regulierung und Tenant stehen noch aus.",
+      "reading_en": "Phase 1 targets up to 100MW from Q1 2028; planning, grid approval, regulation and a tenant remain outstanding.",
+      "interpretation_de": "Belastbares Fruehsignal mit klaren Realisierungsrisiken; kein direkter Consumer-Preisbeleg.",
+      "interpretation_en": "Strong early signal with explicit delivery risks; not direct consumer-price evidence.",
+      "source_url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/",
+      "grade": "A"
     }
   ]
 }

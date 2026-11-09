@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-10-19",
+  "snapshot_date": "2026-11-09",
   "version": 1,
   "scope": "Recherchequellen fuer grosse, oeffentlich dokumentierte KI-Rechenzentren und AI-Factory-Programme weltweit.",
   "method": {
@@ -2181,6 +2181,62 @@
       "access": "web",
       "max_grade": "A",
       "last_verified": "2026-10-19"
+    },
+    {
+      "id": "google-infrastructure-blog",
+      "name": "Google Infrastructure Blog",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/",
+      "geography": "Global",
+      "signals": [
+        "data center investment",
+        "site announcement",
+        "AI infrastructure"
+      ],
+      "search_hints": [
+        "data center",
+        "AI infrastructure",
+        "investment"
+      ],
+      "use_for": "Google-Standorte, Investitionen und regionale Infrastrukturankuendigungen pruefen.",
+      "caveat": "Konzernweite oder regionale Investitionen nur standortbezogen erfassen, wenn der Bezugsrahmen klar ist.",
+      "queue": "hard_reference",
+      "category": "operator_primary_disclosure",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-09"
+    },
+    {
+      "id": "drax-ai-data-centres",
+      "name": "Drax AI Data Centres",
+      "publisher": "Drax",
+      "url": "https://www.drax.com/what-we-do/ai-data-centres/",
+      "geography": "Vereinigtes Koenigreich",
+      "signals": [
+        "planning",
+        "power",
+        "capacity phases",
+        "consultation"
+      ],
+      "search_hints": [
+        "data centre",
+        "MW",
+        "planning",
+        "Brookfield"
+      ],
+      "use_for": "Drax-Yorkshire-Projekt, Konsultation, Genehmigung und Kapazitaetsphasen pruefen.",
+      "caveat": "Phasen 2 und 3 sind Ambitionen; Phase 1 bleibt von Planung, Netz, Regulierung und Tenant abhaengig.",
+      "queue": "hard_reference",
+      "category": "operator_primary_disclosure",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-09"
     }
   ]
 }

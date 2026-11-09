@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-10-19",
+  "snapshot_date": "2026-11-09",
   "scope": "Globaler, quellenbelegter Bestand grosser AI-Rechenzentren, Campusprogramme und klar gekennzeichneter AI-Compute-Deployments. Keine Vollerhebung; Programme und einzelne Standorte werden nicht addiert.",
   "method": {
     "status_method_de": "Status nur nach oeffentlich belegtem physischem Meilenstein. 'On track' erfordert ein publiziertes Zieldatum und einen aktuellen, vergleichbaren Fortschrittsnachweis.",
@@ -5244,6 +5244,148 @@
         "score": null,
         "band": "unknown",
         "metric_coverage": 0,
+        "method_version": "1.0"
+      }
+    },
+    {
+      "id": "google-wyoming-ai-campus",
+      "name": "Google Southeast Wyoming AI Data Center",
+      "operator": "Google",
+      "partners": "Tallgrass Energy; Black Hills Energy; American Electric Power; Related Digital",
+      "country": "USA",
+      "iso3": "USA",
+      "region": "Nordamerika",
+      "location": "Suedost-Wyoming",
+      "lat": 41.15,
+      "lon": -104.8,
+      "location_precision": "Regionale Naeherung in Suedost-Wyoming; exakte Parzelle nicht offengelegt",
+      "record_type": "facility",
+      "current_status": "planned",
+      "realization": "planned",
+      "schedule": "not_assessable",
+      "confidence": "high",
+      "planned_capacity": "1,8 GW AI-Campus aus der urspruenglichen Crusoe-/Tallgrass-Planung; Google hat den Standort uebernommen",
+      "investment": "17 Mrd. USD Google-Investition in den ersten Wyoming-Data-Center-Standort",
+      "announced": "2026-11-05",
+      "target_live": null,
+      "actual_live": null,
+      "latest_update": "Google hat den von Crusoe und Tallgrass vorentwickelten Standort in Suedost-Wyoming uebernommen und eine Investition von 17 Mrd. USD angekuendigt. Genehmigungen und Energiestrategie wurden vorbereitet; Bau- und Betriebsmeilensteine sind noch nicht verifiziert.",
+      "last_checked": "2026-11-09",
+      "history": [
+        {
+          "date": "2025-07-24",
+          "status": "planned",
+          "text": "Crusoe und Tallgrass kuendigten einen 1,8-GW-AI-Campus in Suedost-Wyoming an."
+        },
+        {
+          "date": "2026-11-05",
+          "status": "planned",
+          "text": "Google kuendigt 17 Mrd. USD fuer sein erstes Wyoming-Rechenzentrum an."
+        },
+        {
+          "date": "2026-11-06",
+          "status": "planned",
+          "text": "Crusoe bestaetigt die Uebernahme des vorentwickelten Standorts durch Google."
+        }
+      ],
+      "sources": [
+        {
+          "date": "2025-07-24",
+          "grade": "A",
+          "publisher": "Crusoe",
+          "title": "Crusoe and Tallgrass Announce AI Data Center in Wyoming",
+          "url": "https://crusoe.ai/newsroom/crusoe-and-tallgrass-announce-ai-data-center-in-wyoming/"
+        },
+        {
+          "date": "2026-11-05",
+          "grade": "A",
+          "publisher": "Google",
+          "title": "Google’s data center investment in Wyoming",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/"
+        },
+        {
+          "date": "2026-11-06",
+          "grade": "A",
+          "publisher": "Crusoe",
+          "title": "Google Acquires Crusoe’s Wyoming Data Center Site",
+          "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update"
+        }
+      ],
+      "impact": {
+        "power_mw": 1800,
+        "investment_usd_bn": 17,
+        "investment_value_type": "exact",
+        "investment_countable": true,
+        "accelerator_count": null,
+        "component_scores": {
+          "power": 88,
+          "investment": 73.5
+        },
+        "score": 82,
+        "band": "mega",
+        "metric_coverage": 0.8,
+        "method_version": "1.0"
+      }
+    },
+    {
+      "id": "drax-brookfield-yorkshire-ai-campus",
+      "name": "Drax–Brookfield Yorkshire AI Data Center",
+      "operator": "Radiant / Drax",
+      "partners": "Brookfield; Qai",
+      "country": "Vereinigtes Koenigreich",
+      "iso3": "GBR",
+      "region": "Europa",
+      "location": "Drax Power Station, Selby, North Yorkshire",
+      "lat": 53.735,
+      "lon": -0.996,
+      "location_precision": "Drax-Power-Station-Gelaende; keine exakte Bauparzelle",
+      "record_type": "facility",
+      "current_status": "planned",
+      "realization": "planned",
+      "schedule": "on_track",
+      "confidence": "high",
+      "planned_capacity": "Phase 1 bis 100 MW ab Q1 2028; Ausbauambition 500 MW bis 2031 und weitere Kapazitaet danach",
+      "investment": "Bis zu 2,5 Mrd. GBP Backing fuer Phase 1; Gesamtentwicklung koennte 20 Mrd. GBP uebersteigen",
+      "announced": "2026-11-03",
+      "target_live": "Phase 1 ab Q1 2028",
+      "actual_live": null,
+      "latest_update": "Drax, Brookfield, Radiant und Qai haben die Partnerschaft fuer einen phasenweisen AI-Rechenzentrumscampus angekuendigt. Die erste 100-MW-Phase geht in die Konsultations- und Planungsphase; Genehmigungen, Netzfreigaben und ein Tenant stehen noch aus.",
+      "last_checked": "2026-11-09",
+      "history": [
+        {
+          "date": "2026-11-03",
+          "status": "planned",
+          "text": "Partnerschaft und Phase 1 bis 100 MW mit Ziel Q1 2028 angekuendigt; Konsultation und formale Planung folgen."
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "grade": "A",
+          "publisher": "Drax",
+          "title": "Drax, Brookfield, Radiant and Qai announce £20bn partnership to deliver GW-scale data centre capacity",
+          "url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/"
+        },
+        {
+          "date": "2026-11",
+          "grade": "A",
+          "publisher": "Drax",
+          "title": "Data centre at Drax Power Station public consultation",
+          "url": "https://www.drax.com/what-we-do/data-centre-at-drax-power-station/"
+        }
+      ],
+      "impact": {
+        "power_mw": 100,
+        "investment_usd_bn": null,
+        "investment_value_type": null,
+        "investment_countable": false,
+        "accelerator_count": null,
+        "component_scores": {
+          "power": 54.2
+        },
+        "score": 54,
+        "band": "regional",
+        "metric_coverage": 0.45,
         "method_version": "1.0"
       }
     }

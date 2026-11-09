@@ -1,11 +1,11 @@
 {
   "snapshot_date": "2026-10-19",
-  "generated_at": "2026-10-19T06:01:12.955Z",
+  "generated_at": "2026-11-09T07:14:43.910Z",
   "version": 1,
   "market": "DE",
   "currency": "EUR",
-  "period_start": "2025-10-19",
-  "period_end": "2026-10-18",
+  "period_start": "2025-11-09",
+  "period_end": "2026-11-08",
   "source": {
     "id": "geizhals-public-price-history",
     "publisher": "Geizhals",
@@ -40,29 +40,18 @@
       "wishlist_url": "https://geizhals.de/wishlists/5081030",
       "target_product_count": 12,
       "meta": {
-        "current_best": 18444.29,
-        "last_formatted": "18.10.2026",
-        "first_ts": 1693958400,
-        "last_ts": 1792367999
+        "last_formatted": "08.11.2026",
+        "last_ts": 1794182399,
+        "current_best": 22863.24,
+        "first_ts": 1693958400
       },
       "raw_basket_monthly": [
         {
-          "month": "2025-10",
-          "observed_days": 13,
-          "priced_days": 13,
-          "last_price_eur": 7901.19,
-          "average_price_eur": 7945.17,
-          "min_price_eur": 7589.64,
-          "max_price_eur": 8098.87,
-          "min_priced_item_count": 11,
-          "max_priced_item_count": 11
-        },
-        {
           "month": "2025-11",
-          "observed_days": 30,
-          "priced_days": 30,
+          "observed_days": 22,
+          "priced_days": 22,
           "last_price_eur": 8492.86,
-          "average_price_eur": 8359.7,
+          "average_price_eur": 8427.08,
           "min_price_eur": 7773.91,
           "max_price_eur": 9039.77,
           "min_priced_item_count": 11,
@@ -180,152 +169,163 @@
         },
         {
           "month": "2026-10",
-          "observed_days": 18,
-          "priced_days": 18,
-          "last_price_eur": 18444.29,
-          "average_price_eur": 17801.8,
-          "min_price_eur": 14680.96,
-          "max_price_eur": 18444.29,
-          "min_priced_item_count": 11,
+          "observed_days": 31,
+          "priced_days": 31,
+          "last_price_eur": 24329.84,
+          "average_price_eur": 17649.84,
+          "min_price_eur": 8647.58,
+          "max_price_eur": 28741.45,
+          "min_priced_item_count": 10,
           "max_priced_item_count": 12
+        },
+        {
+          "month": "2026-11",
+          "observed_days": 8,
+          "priced_days": 8,
+          "last_price_eur": 23270.43,
+          "average_price_eur": 24134.69,
+          "min_price_eur": 23270.43,
+          "max_price_eur": 24569.89,
+          "min_priced_item_count": 11,
+          "max_priced_item_count": 11
         }
       ],
       "comparable_index": {
-        "eligible_product_count": 11,
-        "excluded_product_count": 1,
-        "baseline_start": "2025-10-19",
-        "baseline_end": "2025-11-18",
+        "eligible_product_count": 12,
+        "excluded_product_count": 0,
+        "baseline_start": "2025-11-09",
+        "baseline_end": "2025-12-09",
         "baseline_value": 100,
         "monthly": [
           {
-            "month": "2025-10",
-            "observed_days": 13,
-            "valid_index_days": 13,
-            "last_index": 99.62,
-            "average_index": 100.17,
-            "min_index": 98.57,
-            "max_index": 101.09,
-            "average_direct_coverage": 1
-          },
-          {
             "month": "2025-11",
-            "observed_days": 30,
-            "valid_index_days": 30,
-            "last_index": 100.11,
-            "average_index": 100.03,
-            "min_index": 97.39,
-            "max_index": 101.83,
-            "average_direct_coverage": 0.9879
+            "observed_days": 22,
+            "valid_index_days": 22,
+            "last_index": 99.65,
+            "average_index": 98.81,
+            "min_index": 95.4,
+            "max_index": 101.22,
+            "average_direct_coverage": 0.9508
           },
           {
             "month": "2025-12",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 103.71,
-            "average_index": 100.62,
-            "min_index": 93.27,
-            "max_index": 103.71,
-            "average_direct_coverage": 0.9091
+            "last_index": 103.8,
+            "average_index": 100.9,
+            "min_index": 94.25,
+            "max_index": 103.8,
+            "average_direct_coverage": 0.9167
           },
           {
             "month": "2026-01",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 121.55,
-            "average_index": 112.58,
-            "min_index": 102.31,
-            "max_index": 122.53,
-            "average_direct_coverage": 0.9296
+            "last_index": 119.05,
+            "average_index": 111.38,
+            "min_index": 100.31,
+            "max_index": 120.8,
+            "average_direct_coverage": 0.9328
           },
           {
             "month": "2026-02",
             "observed_days": 28,
             "valid_index_days": 28,
-            "last_index": 117.67,
-            "average_index": 118.44,
-            "min_index": 115.14,
-            "max_index": 121.4,
-            "average_direct_coverage": 1
+            "last_index": 117.09,
+            "average_index": 117.47,
+            "min_index": 114.58,
+            "max_index": 120.58,
+            "average_direct_coverage": 0.9167
           },
           {
             "month": "2026-03",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 111.78,
-            "average_index": 116.6,
-            "min_index": 111.78,
-            "max_index": 118.75,
-            "average_direct_coverage": 1
+            "last_index": 111.23,
+            "average_index": 116.02,
+            "min_index": 111.23,
+            "max_index": 118.16,
+            "average_direct_coverage": 0.9167
           },
           {
             "month": "2026-04",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 112.89,
-            "average_index": 114.82,
-            "min_index": 112.89,
-            "max_index": 117.02,
+            "last_index": 111.03,
+            "average_index": 112.9,
+            "min_index": 111.03,
+            "max_index": 114.98,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-05",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 115.33,
-            "average_index": 115.58,
-            "min_index": 114.61,
-            "max_index": 116.17,
+            "last_index": 114.27,
+            "average_index": 113.68,
+            "min_index": 112.76,
+            "max_index": 114.27,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-06",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 114.83,
-            "average_index": 114.38,
-            "min_index": 112.38,
-            "max_index": 116.26,
-            "average_direct_coverage": 1
+            "last_index": 114.27,
+            "average_index": 113.22,
+            "min_index": 111.58,
+            "max_index": 115.11,
+            "average_direct_coverage": 0.9639
           },
           {
             "month": "2026-07",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 125.96,
-            "average_index": 119.7,
-            "min_index": 114.75,
-            "max_index": 125.96,
-            "average_direct_coverage": 0.9971
+            "last_index": 125.34,
+            "average_index": 119.11,
+            "min_index": 114.19,
+            "max_index": 125.34,
+            "average_direct_coverage": 0.914
           },
           {
             "month": "2026-08",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 140.62,
-            "average_index": 135.03,
-            "min_index": 119.98,
-            "max_index": 142.21,
-            "average_direct_coverage": 0.9208
+            "last_index": 137.98,
+            "average_index": 134.51,
+            "min_index": 119.39,
+            "max_index": 141.51,
+            "average_direct_coverage": 0.8548
           },
           {
             "month": "2026-09",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 146.35,
-            "average_index": 143.5,
-            "min_index": 139.44,
-            "max_index": 148.1,
-            "average_direct_coverage": 0.9182
+            "last_index": 142.16,
+            "average_index": 140.97,
+            "min_index": 136.5,
+            "max_index": 143.71,
+            "average_direct_coverage": 0.925
           },
           {
             "month": "2026-10",
-            "observed_days": 18,
-            "valid_index_days": 18,
-            "last_index": 168.9,
-            "average_index": 158.41,
-            "min_index": 150.45,
-            "max_index": 168.9,
-            "average_direct_coverage": 0.9192
+            "observed_days": 31,
+            "valid_index_days": 31,
+            "last_index": 178.04,
+            "average_index": 160.16,
+            "min_index": 146.72,
+            "max_index": 181.35,
+            "average_direct_coverage": 0.9086
+          },
+          {
+            "month": "2026-11",
+            "observed_days": 8,
+            "valid_index_days": 8,
+            "last_index": 185.29,
+            "average_index": 178.67,
+            "min_index": 170.13,
+            "max_index": 185.29,
+            "average_direct_coverage": 0.9167
           }
         ]
       },
@@ -335,32 +335,21 @@
           "name": "Sapphire Pulse Radeon RX 7800 XT 16GB",
           "mpn": "11330-02-20G",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "max": 1114.59,
-            "last_ts": 1792367999,
             "min": 454.49,
             "first_ts": 1693958400,
-            "current_best": 999.99
+            "last_formatted": "08.11.2026",
+            "max": 1499.95,
+            "current_best": 990,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 0,
-              "last_price_eur": null,
-              "average_price_eur": null,
-              "min_price_eur": null,
-              "max_price_eur": null,
-              "min_priced_item_count": 0,
-              "max_priced_item_count": 0
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 16,
+              "observed_days": 22,
+              "priced_days": 13,
               "last_price_eur": 917.72,
-              "average_price_eur": 827.16,
-              "min_price_eur": 524.99,
+              "average_price_eur": 875.42,
+              "min_price_eur": 555.39,
               "max_price_eur": 917.72,
               "min_priced_item_count": 0,
               "max_priced_item_count": 1
@@ -477,12 +466,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
+              "observed_days": 31,
+              "priced_days": 31,
               "last_price_eur": 999.99,
               "average_price_eur": 999.99,
               "min_price_eur": 999.99,
               "max_price_eur": 999.99,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1499.95,
+              "average_price_eur": 1074.98,
+              "min_price_eur": 999.99,
+              "max_price_eur": 1499.95,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -494,30 +494,19 @@
           "mpn": "90YV0JC4-M0NA00",
           "meta": {
             "last_ts": 1791676799,
-            "last_formatted": "10.10.2026",
             "current_best": null,
-            "min": 300.56,
             "first_ts": 1724198400,
-            "max": 673.47
+            "max": 673.47,
+            "min": 300.56,
+            "last_formatted": "10.10.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 339.9,
-              "average_price_eur": 339.9,
-              "min_price_eur": 339.9,
-              "max_price_eur": 339.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 26,
+              "observed_days": 22,
+              "priced_days": 18,
               "last_price_eur": 411.96,
-              "average_price_eur": 364.84,
+              "average_price_eur": 375.93,
               "min_price_eur": 339.9,
               "max_price_eur": 411.96,
               "min_priced_item_count": 0,
@@ -635,7 +624,7 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
+              "observed_days": 31,
               "priced_days": 2,
               "last_price_eur": 366.7,
               "average_price_eur": 366.7,
@@ -643,6 +632,17 @@
               "max_price_eur": 366.7,
               "min_priced_item_count": 0,
               "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 0,
+              "last_price_eur": null,
+              "average_price_eur": null,
+              "min_price_eur": null,
+              "max_price_eur": null,
+              "min_priced_item_count": 0,
+              "max_priced_item_count": 0
             }
           ]
         },
@@ -651,29 +651,18 @@
           "name": "ASRock Arc B580 Challenger 12GB OC",
           "mpn": "90-GA5LZZ-00UANF",
           "meta": {
-            "max": 355.77,
+            "last_ts": 1794182399,
+            "current_best": 399.9,
             "first_ts": 1733270400,
+            "last_formatted": "08.11.2026",
             "min": 227.72,
-            "last_formatted": "18.10.2026",
-            "current_best": 354.77,
-            "last_ts": 1792367999
+            "max": 399.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 256.37,
-              "average_price_eur": 253.91,
-              "min_price_eur": 249.04,
-              "max_price_eur": 256.37,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 256.37,
               "average_price_eur": 256.37,
               "min_price_eur": 256.34,
@@ -793,12 +782,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 354.77,
-              "average_price_eur": 343.66,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 375.71,
+              "average_price_eur": 354.29,
               "min_price_eur": 324.9,
-              "max_price_eur": 355.77,
+              "max_price_eur": 375.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 399.9,
+              "average_price_eur": 388.37,
+              "min_price_eur": 375.71,
+              "max_price_eur": 399.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -809,31 +809,20 @@
           "name": "ASUS TUF Gaming GeForce RTX 5090 32GB",
           "mpn": "90YV0LY1-M0NA00",
           "meta": {
-            "max": 9769.2,
             "first_ts": 1740096000,
-            "min": 2019.26,
-            "current_best": 9769.2,
-            "last_formatted": "18.10.2026",
-            "last_ts": 1792367999
+            "current_best": 13357.03,
+            "last_ts": 1794182399,
+            "max": 19533.08,
+            "last_formatted": "08.11.2026",
+            "min": 2019.26
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 2649,
-              "average_price_eur": 2638.23,
-              "min_price_eur": 2329,
-              "max_price_eur": 2699,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 2747.88,
-              "average_price_eur": 2722.46,
+              "average_price_eur": 2735.39,
               "min_price_eur": 2019.26,
               "max_price_eur": 2849,
               "min_priced_item_count": 1,
@@ -951,12 +940,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 9769.2,
-              "average_price_eur": 9419.83,
+              "observed_days": 31,
+              "priced_days": 26,
+              "last_price_eur": 15049.75,
+              "average_price_eur": 10757.04,
               "min_price_eur": 6548.98,
-              "max_price_eur": 9769.2,
+              "max_price_eur": 19533.08,
+              "min_priced_item_count": 0,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 13357.03,
+              "average_price_eur": 14838.04,
+              "min_price_eur": 13357.03,
+              "max_price_eur": 15049.75,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -967,31 +967,20 @@
           "name": "ASUS Prime GeForce RTX 5080 OC 16GB",
           "mpn": "90YV0LX0-M0NA00",
           "meta": {
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 1679,
-            "min": 976.65,
+            "current_best": 2079,
+            "last_ts": 1794182399,
+            "max": 2199.99,
+            "last_formatted": "08.11.2026",
             "first_ts": 1738195200,
-            "max": 2199.99
+            "min": 976.65
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 1049,
-              "average_price_eur": 1090.59,
-              "min_price_eur": 1049,
-              "max_price_eur": 1178.89,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 1069,
-              "average_price_eur": 1065.72,
+              "average_price_eur": 1063.72,
               "min_price_eur": 1046.39,
               "max_price_eur": 1093.8,
               "min_priced_item_count": 1,
@@ -1109,12 +1098,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1679,
-              "average_price_eur": 1580.58,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1999.9,
+              "average_price_eur": 1695.35,
               "min_price_eur": 1461.11,
-              "max_price_eur": 1679,
+              "max_price_eur": 1999.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1999.9,
+              "average_price_eur": 1877.47,
+              "min_price_eur": 1549,
+              "max_price_eur": 1999.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -1125,33 +1125,22 @@
           "name": "ASUS Prime GeForce RTX 5070 Ti OC 16GB",
           "mpn": "90YV0MF0-M0NA00",
           "meta": {
+            "max": 1416.24,
             "min": 749.99,
+            "last_formatted": "08.11.2026",
             "first_ts": 1740009600,
-            "max": 1370,
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 1296.64
+            "current_best": 1439.9,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 794.19,
-              "average_price_eur": 795.39,
-              "min_price_eur": 787.99,
-              "max_price_eur": 799,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 777,
-              "average_price_eur": 780.99,
-              "min_price_eur": 749.99,
-              "max_price_eur": 798.92,
+              "average_price_eur": 779.19,
+              "min_price_eur": 762,
+              "max_price_eur": 798.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             },
@@ -1267,12 +1256,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1296.64,
-              "average_price_eur": 1268.31,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1375.99,
+              "average_price_eur": 1305.81,
               "min_price_eur": 1249,
-              "max_price_eur": 1296.64,
+              "max_price_eur": 1375.99,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1416.24,
+              "average_price_eur": 1354.02,
+              "min_price_eur": 1242.59,
+              "max_price_eur": 1416.24,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -1283,31 +1283,20 @@
           "name": "ASUS Prime GeForce RTX 5070 OC 12GB",
           "mpn": "90YV0M10-M0NA00",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "last_ts": 1792367999,
-            "first_ts": 1741219200,
             "min": 494.1,
-            "current_best": 892.9,
-            "max": 999
+            "last_formatted": "08.11.2026",
+            "max": 999,
+            "last_ts": 1794182399,
+            "first_ts": 1741219200,
+            "current_best": 926.8
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 538.9,
-              "average_price_eur": 553.12,
-              "min_price_eur": 538.9,
-              "max_price_eur": 559.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 529.9,
-              "average_price_eur": 537.85,
+              "average_price_eur": 537.52,
               "min_price_eur": 494.1,
               "max_price_eur": 549,
               "min_priced_item_count": 1,
@@ -1425,12 +1414,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 892.9,
-              "average_price_eur": 852.53,
-              "min_price_eur": 799.99,
-              "max_price_eur": 892.9,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 869.95,
+              "average_price_eur": 859.09,
+              "min_price_eur": 748.86,
+              "max_price_eur": 919,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 926.8,
+              "average_price_eur": 931.25,
+              "min_price_eur": 926.18,
+              "max_price_eur": 939,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -1441,31 +1441,20 @@
           "name": "Sapphire Pulse Radeon RX 9070 XT 16GB",
           "mpn": "11348-03-20G",
           "meta": {
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 889,
+            "last_formatted": "08.11.2026",
+            "max": 999,
+            "last_ts": 1794182399,
+            "current_best": 959.19,
             "min": 547.5,
-            "first_ts": 1741219200,
-            "max": 928
+            "first_ts": 1741219200
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 628.99,
-              "average_price_eur": 625.15,
-              "min_price_eur": 619,
-              "max_price_eur": 629,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 609,
-              "average_price_eur": 622.82,
+              "average_price_eur": 620.57,
               "min_price_eur": 599.95,
               "max_price_eur": 629,
               "min_priced_item_count": 1,
@@ -1583,12 +1572,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 889,
-              "average_price_eur": 849.79,
-              "min_price_eur": 832.23,
-              "max_price_eur": 889,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 904.7,
+              "average_price_eur": 878.49,
+              "min_price_eur": 819.99,
+              "max_price_eur": 997,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 959.19,
+              "average_price_eur": 983.02,
+              "min_price_eur": 956.81,
+              "max_price_eur": 999,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -1599,33 +1599,22 @@
           "name": "Sapphire Pulse Radeon RX 9070 16GB",
           "mpn": "11349-03-20G",
           "meta": {
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 729,
             "first_ts": 1741219200,
+            "current_best": 859,
+            "last_ts": 1794182399,
             "min": 483.66,
-            "max": 817.41
+            "last_formatted": "08.11.2026",
+            "max": 859.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 572.88,
-              "average_price_eur": 571.48,
-              "min_price_eur": 568.99,
-              "max_price_eur": 577.97,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 529.99,
-              "average_price_eur": 545.65,
+              "average_price_eur": 541.13,
               "min_price_eur": 529.99,
-              "max_price_eur": 576.72,
+              "max_price_eur": 547.55,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             },
@@ -1741,12 +1730,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 729,
-              "average_price_eur": 727.81,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 849,
+              "average_price_eur": 744.3,
               "min_price_eur": 723.9,
-              "max_price_eur": 729,
+              "max_price_eur": 849,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 859,
+              "average_price_eur": 826.7,
+              "min_price_eur": 606.99,
+              "max_price_eur": 859.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -1757,31 +1757,20 @@
           "name": "ASUS Dual GeForce RTX 5060 Ti OC 16GB",
           "mpn": "90YV0MH0-M0NA00",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "max": 739,
-            "last_ts": 1792367999,
-            "current_best": 739,
+            "current_best": 734.73,
+            "last_ts": 1794182399,
+            "max": 799,
+            "last_formatted": "08.11.2026",
             "first_ts": 1744761600,
             "min": 385.3
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 429,
-              "average_price_eur": 428.84,
-              "min_price_eur": 428.72,
-              "max_price_eur": 429,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 424,
-              "average_price_eur": 426.28,
+              "average_price_eur": 425.4,
               "min_price_eur": 418,
               "max_price_eur": 429,
               "min_priced_item_count": 1,
@@ -1899,12 +1888,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 739,
-              "average_price_eur": 707.43,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 779,
+              "average_price_eur": 726.84,
               "min_price_eur": 589.99,
-              "max_price_eur": 739,
+              "max_price_eur": 779,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 734.73,
+              "average_price_eur": 773.58,
+              "min_price_eur": 734.73,
+              "max_price_eur": 799,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -1915,31 +1915,20 @@
           "name": "ASUS Dual GeForce RTX 5060 OC 8GB",
           "mpn": "90YV0N12-M0NA00",
           "meta": {
-            "max": 478.9,
-            "first_ts": 1747612800,
+            "max": 484.9,
             "min": 252.9,
-            "current_best": 474.8,
-            "last_formatted": "18.10.2026",
-            "last_ts": 1792367999
+            "last_formatted": "08.11.2026",
+            "first_ts": 1747612800,
+            "current_best": 478.52,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 289.8,
-              "average_price_eur": 295.14,
-              "min_price_eur": 289.8,
-              "max_price_eur": 297.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 287,
-              "average_price_eur": 292.41,
+              "average_price_eur": 291.5,
               "min_price_eur": 259,
               "max_price_eur": 296.9,
               "min_priced_item_count": 1,
@@ -2057,12 +2046,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 474.8,
-              "average_price_eur": 447.83,
-              "min_price_eur": 399,
-              "max_price_eur": 478.9,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 479.95,
+              "average_price_eur": 455.96,
+              "min_price_eur": 385.04,
+              "max_price_eur": 484.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 478.52,
+              "average_price_eur": 469.78,
+              "min_price_eur": 447.09,
+              "max_price_eur": 478.62,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -2073,31 +2073,20 @@
           "name": "Sapphire Pulse Radeon RX 9060 XT 16GB",
           "mpn": "11350-03-20G",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "current_best": 619.99,
-            "last_ts": 1792367999,
-            "max": 629,
+            "last_ts": 1794182399,
             "first_ts": 1749081600,
+            "current_best": 639.17,
+            "max": 646.9,
+            "last_formatted": "08.11.2026",
             "min": 324.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 353.16,
-              "average_price_eur": 353.42,
-              "min_price_eur": 353.16,
-              "max_price_eur": 353.69,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 345,
-              "average_price_eur": 351.82,
+              "average_price_eur": 351.4,
               "min_price_eur": 344.99,
               "max_price_eur": 357.97,
               "min_priced_item_count": 1,
@@ -2215,12 +2204,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 619.99,
-              "average_price_eur": 563.3,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 645.9,
+              "average_price_eur": 584.01,
               "min_price_eur": 537.9,
-              "max_price_eur": 629,
+              "max_price_eur": 646.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 639.17,
+              "average_price_eur": 617.47,
+              "min_price_eur": 537.9,
+              "max_price_eur": 646.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -2234,30 +2234,19 @@
       "wishlist_url": "https://geizhals.de/wishlists/5081039",
       "target_product_count": 10,
       "meta": {
-        "last_formatted": "18.10.2026",
-        "current_best": 9020.13,
-        "last_ts": 1792367999,
-        "first_ts": 1666656000
+        "last_ts": 1794182399,
+        "first_ts": 1666656000,
+        "current_best": 9632.09,
+        "last_formatted": "08.11.2026"
       },
       "raw_basket_monthly": [
         {
-          "month": "2025-10",
-          "observed_days": 13,
-          "priced_days": 13,
-          "last_price_eur": 2421.03,
-          "average_price_eur": 2189.21,
-          "min_price_eur": 1976.29,
-          "max_price_eur": 2421.03,
-          "min_priced_item_count": 10,
-          "max_priced_item_count": 10
-        },
-        {
           "month": "2025-11",
-          "observed_days": 30,
-          "priced_days": 30,
+          "observed_days": 22,
+          "priced_days": 22,
           "last_price_eur": 4540.43,
-          "average_price_eur": 3199.33,
-          "min_price_eur": 2464.25,
+          "average_price_eur": 3431.37,
+          "min_price_eur": 2799.68,
           "max_price_eur": 4540.43,
           "min_priced_item_count": 10,
           "max_priced_item_count": 10
@@ -2374,12 +2363,23 @@
         },
         {
           "month": "2026-10",
-          "observed_days": 18,
-          "priced_days": 18,
-          "last_price_eur": 8956.1,
-          "average_price_eur": 8623.2,
+          "observed_days": 31,
+          "priced_days": 31,
+          "last_price_eur": 9619.97,
+          "average_price_eur": 8843.97,
           "min_price_eur": 8282.15,
-          "max_price_eur": 8956.15,
+          "max_price_eur": 9619.97,
+          "min_priced_item_count": 10,
+          "max_priced_item_count": 10
+        },
+        {
+          "month": "2026-11",
+          "observed_days": 8,
+          "priced_days": 8,
+          "last_price_eur": 9604.45,
+          "average_price_eur": 9602.31,
+          "min_price_eur": 9507.12,
+          "max_price_eur": 9894.73,
           "min_priced_item_count": 10,
           "max_priced_item_count": 10
         }
@@ -2387,138 +2387,138 @@
       "comparable_index": {
         "eligible_product_count": 10,
         "excluded_product_count": 0,
-        "baseline_start": "2025-10-19",
-        "baseline_end": "2025-11-18",
+        "baseline_start": "2025-11-09",
+        "baseline_end": "2025-12-09",
         "baseline_value": 100,
         "monthly": [
           {
-            "month": "2025-10",
-            "observed_days": 13,
-            "valid_index_days": 13,
-            "last_index": 96.69,
-            "average_index": 86.89,
-            "min_index": 78.74,
-            "max_index": 96.69,
-            "average_direct_coverage": 1
-          },
-          {
             "month": "2025-11",
-            "observed_days": 30,
-            "valid_index_days": 30,
-            "last_index": 184.19,
-            "average_index": 128.69,
-            "min_index": 98.85,
-            "max_index": 184.19,
+            "observed_days": 22,
+            "valid_index_days": 22,
+            "last_index": 123.14,
+            "average_index": 92.39,
+            "min_index": 74.98,
+            "max_index": 123.14,
             "average_direct_coverage": 1
           },
           {
             "month": "2025-12",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 245.37,
-            "average_index": 220.73,
-            "min_index": 176.51,
-            "max_index": 245.37,
+            "last_index": 164.04,
+            "average_index": 147.57,
+            "min_index": 118,
+            "max_index": 164.04,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-01",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 270.62,
-            "average_index": 263.28,
-            "min_index": 232.85,
-            "max_index": 282.45,
+            "last_index": 180.92,
+            "average_index": 176.01,
+            "min_index": 155.67,
+            "max_index": 188.83,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-02",
             "observed_days": 28,
             "valid_index_days": 28,
-            "last_index": 260.53,
-            "average_index": 266.91,
-            "min_index": 256.13,
-            "max_index": 275.56,
+            "last_index": 174.18,
+            "average_index": 178.44,
+            "min_index": 171.24,
+            "max_index": 184.22,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-03",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 247,
-            "average_index": 252.42,
-            "min_index": 245.27,
-            "max_index": 259.65,
+            "last_index": 165.13,
+            "average_index": 168.75,
+            "min_index": 163.98,
+            "max_index": 173.59,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-04",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 249.35,
-            "average_index": 246.95,
-            "min_index": 226.65,
-            "max_index": 251.41,
+            "last_index": 166.7,
+            "average_index": 165.1,
+            "min_index": 151.53,
+            "max_index": 168.08,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-05",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 249.63,
-            "average_index": 250.44,
-            "min_index": 244.28,
-            "max_index": 255.65,
+            "last_index": 166.89,
+            "average_index": 167.43,
+            "min_index": 163.31,
+            "max_index": 170.91,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-06",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 262.85,
-            "average_index": 255.86,
-            "min_index": 248.82,
-            "max_index": 262.85,
+            "last_index": 175.73,
+            "average_index": 171.06,
+            "min_index": 166.35,
+            "max_index": 175.73,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-07",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 295.23,
-            "average_index": 277.24,
-            "min_index": 264.29,
-            "max_index": 295.23,
+            "last_index": 197.37,
+            "average_index": 185.35,
+            "min_index": 176.69,
+            "max_index": 197.37,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-08",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 310.06,
-            "average_index": 306.37,
-            "min_index": 285.31,
-            "max_index": 312.34,
+            "last_index": 207.29,
+            "average_index": 204.82,
+            "min_index": 190.74,
+            "max_index": 208.82,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-09",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 332.08,
-            "average_index": 319.73,
-            "min_index": 301.58,
-            "max_index": 332.08,
+            "last_index": 222.01,
+            "average_index": 213.76,
+            "min_index": 201.62,
+            "max_index": 222.01,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-10",
-            "observed_days": 18,
-            "valid_index_days": 18,
-            "last_index": 356.27,
-            "average_index": 345.32,
-            "min_index": 331.91,
-            "max_index": 356.27,
+            "observed_days": 31,
+            "valid_index_days": 31,
+            "last_index": 252.11,
+            "average_index": 235.55,
+            "min_index": 221.9,
+            "max_index": 252.34,
+            "average_direct_coverage": 1
+          },
+          {
+            "month": "2026-11",
+            "observed_days": 8,
+            "valid_index_days": 8,
+            "last_index": 253.18,
+            "average_index": 252.96,
+            "min_index": 251.25,
+            "max_index": 258.57,
             "average_direct_coverage": 1
           }
         ]
@@ -2529,32 +2529,21 @@
           "name": "G.Skill Trident Z5 NEO RGB 64GB DDR5-6000 CL30",
           "mpn": "F5-6000J3040G32GX2-TZ5NR",
           "meta": {
-            "max": 1268.23,
-            "last_ts": 1792367999,
-            "current_best": 1213.45,
+            "last_ts": 1794182399,
+            "current_best": 1408.99,
+            "max": 1408.99,
+            "last_formatted": "08.11.2026",
             "first_ts": 1666656000,
-            "min": 194.9,
-            "last_formatted": "18.10.2026"
+            "min": 194.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 379.9,
-              "average_price_eur": 338.91,
-              "min_price_eur": 299,
-              "max_price_eur": 379.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 650,
-              "average_price_eur": 482.6,
-              "min_price_eur": 385.47,
+              "average_price_eur": 514.84,
+              "min_price_eur": 429,
               "max_price_eur": 650,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -2671,12 +2660,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1213.45,
-              "average_price_eur": 1210.11,
-              "min_price_eur": 1171.2,
-              "max_price_eur": 1219.48,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1351.17,
+              "average_price_eur": 1221.57,
+              "min_price_eur": 1079.13,
+              "max_price_eur": 1351.24,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1408.99,
+              "average_price_eur": 1357.31,
+              "min_price_eur": 1317.47,
+              "max_price_eur": 1408.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -2687,32 +2687,21 @@
           "name": "G.Skill Flare X5 32GB DDR5-6000 CL30",
           "mpn": "F5-6000J3038F16GX2-FX5",
           "meta": {
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 660,
-            "first_ts": 1679875200,
+            "max": 665.2,
             "min": 89.9,
-            "max": 665.2
+            "last_formatted": "08.11.2026",
+            "last_ts": 1794182399,
+            "current_best": 630.46,
+            "first_ts": 1679875200
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 179,
-              "average_price_eur": 161.5,
-              "min_price_eur": 148.52,
-              "max_price_eur": 179,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 334.52,
-              "average_price_eur": 238.07,
-              "min_price_eur": 166.66,
+              "average_price_eur": 257.55,
+              "min_price_eur": 201.9,
               "max_price_eur": 334.52,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -2829,12 +2818,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 660,
-              "average_price_eur": 658.12,
-              "min_price_eur": 629.55,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 635.18,
+              "average_price_eur": 652.74,
+              "min_price_eur": 599,
               "max_price_eur": 665.2,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 630.46,
+              "average_price_eur": 632.38,
+              "min_price_eur": 626.07,
+              "max_price_eur": 659.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -2845,31 +2845,20 @@
           "name": "Corsair Vengeance 64GB DDR5-6000 CL30",
           "mpn": "CMK64GX5M2B6000Z30",
           "meta": {
-            "max": 1199,
-            "last_ts": 1792367999,
-            "min": 194.9,
+            "max": 1292.68,
+            "last_ts": 1794182399,
+            "current_best": 1235.22,
+            "last_formatted": "08.11.2026",
             "first_ts": 1684713600,
-            "current_best": 1171.47,
-            "last_formatted": "18.10.2026"
+            "min": 194.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 339.09,
-              "average_price_eur": 299.52,
-              "min_price_eur": 249,
-              "max_price_eur": 339.09,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 629,
-              "average_price_eur": 433.6,
+              "average_price_eur": 467.96,
               "min_price_eur": 267.54,
               "max_price_eur": 629,
               "min_priced_item_count": 1,
@@ -2987,12 +2976,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1171.47,
-              "average_price_eur": 1155.37,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1292.68,
+              "average_price_eur": 1171.38,
               "min_price_eur": 1099.98,
-              "max_price_eur": 1171.47,
+              "max_price_eur": 1292.68,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1235.22,
+              "average_price_eur": 1212.57,
+              "min_price_eur": 1189.91,
+              "max_price_eur": 1235.22,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3003,31 +3003,20 @@
           "name": "Corsair Vengeance 32GB DDR5-6000 CL30",
           "mpn": "CMK32GX5M2B6000Z30",
           "meta": {
-            "current_best": 585.45,
-            "last_formatted": "18.10.2026",
-            "last_ts": 1792367999,
-            "max": 586.97,
+            "first_ts": 1691366400,
             "min": 89.9,
-            "first_ts": 1691366400
+            "max": 619.9,
+            "last_ts": 1794182399,
+            "current_best": 627.89,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 179.9,
-              "average_price_eur": 162.7,
-              "min_price_eur": 146.94,
-              "max_price_eur": 179.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 359,
-              "average_price_eur": 240.76,
+              "average_price_eur": 259.11,
               "min_price_eur": 157.38,
               "max_price_eur": 369,
               "min_priced_item_count": 1,
@@ -3145,12 +3134,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 585.45,
-              "average_price_eur": 552.9,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 593,
+              "average_price_eur": 569.82,
               "min_price_eur": 449,
-              "max_price_eur": 585.45,
+              "max_price_eur": 619.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 619.9,
+              "average_price_eur": 619.9,
+              "min_price_eur": 619.9,
+              "max_price_eur": 619.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3161,32 +3161,21 @@
           "name": "G.Skill Flare X5 64GB DDR5-6000 CL30",
           "mpn": "F5-6000J3040G32GX2-FX5",
           "meta": {
+            "current_best": 1507.66,
+            "last_ts": 1794182399,
+            "max": 1479,
+            "last_formatted": "08.11.2026",
             "first_ts": 1692230400,
-            "last_ts": 1792367999,
-            "current_best": 1439.59,
-            "min": 184.9,
-            "max": 1375.56,
-            "last_formatted": "18.10.2026"
+            "min": 184.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 356.31,
-              "average_price_eur": 320.68,
-              "min_price_eur": 259.95,
-              "max_price_eur": 356.31,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 636.14,
-              "average_price_eur": 480.71,
-              "min_price_eur": 356.31,
+              "average_price_eur": 513.7,
+              "min_price_eur": 424.43,
               "max_price_eur": 636.17,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -3303,12 +3292,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1375.56,
-              "average_price_eur": 1187.15,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1446,
+              "average_price_eur": 1294.42,
               "min_price_eur": 1088.61,
-              "max_price_eur": 1375.56,
+              "max_price_eur": 1446,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1479,
+              "average_price_eur": 1467.06,
+              "min_price_eur": 1446,
+              "max_price_eur": 1479,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3319,32 +3319,21 @@
           "name": "Crucial Pro Overclocking 32GB DDR5-6000 CL36",
           "mpn": "CP2K16G60C36U5B",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "max": 489.99,
             "first_ts": 1708992000,
-            "last_ts": 1792367999,
+            "current_best": 529.99,
+            "last_ts": 1794182399,
+            "max": 539,
             "min": 70.07,
-            "current_best": 489.99
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 135.9,
-              "average_price_eur": 106.29,
-              "min_price_eur": 98.99,
-              "max_price_eur": 135.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 229.99,
-              "average_price_eur": 182.27,
-              "min_price_eur": 138.9,
+              "average_price_eur": 193.73,
+              "min_price_eur": 157.9,
               "max_price_eur": 229.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -3461,12 +3450,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 489.99,
-              "average_price_eur": 475.2,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 499.99,
+              "average_price_eur": 483.01,
               "min_price_eur": 444,
-              "max_price_eur": 489.99,
+              "max_price_eur": 499.99,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 539,
+              "average_price_eur": 529.25,
+              "min_price_eur": 499.99,
+              "max_price_eur": 539,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3477,31 +3477,20 @@
           "name": "Kingston FURY Beast 32GB DDR5-6000 CL30",
           "mpn": "KF560C30BBEK2-32",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "last_ts": 1792367999,
             "first_ts": 1712102400,
             "min": 94.9,
-            "current_best": 579,
-            "max": 649
+            "last_ts": 1794182399,
+            "current_best": 615,
+            "max": 649,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 160.94,
-              "average_price_eur": 145.14,
-              "min_price_eur": 129.9,
-              "max_price_eur": 160.94,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 331.78,
-              "average_price_eur": 206.16,
+              "average_price_eur": 220.85,
               "min_price_eur": 151.23,
               "max_price_eur": 331.78,
               "min_priced_item_count": 1,
@@ -3619,12 +3608,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 579,
-              "average_price_eur": 596.5,
-              "min_price_eur": 579,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 615,
+              "average_price_eur": 591.36,
+              "min_price_eur": 512.52,
               "max_price_eur": 649,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 615,
+              "average_price_eur": 615,
+              "min_price_eur": 615,
+              "max_price_eur": 615,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3635,32 +3635,21 @@
           "name": "Kingston FURY Beast 64GB DDR5-6000 CL30",
           "mpn": "KF560C30BBEK2-64",
           "meta": {
-            "max": 1279.99,
-            "first_ts": 1712102400,
-            "last_ts": 1792367999,
-            "current_best": 1279.99,
+            "last_formatted": "08.11.2026",
             "min": 179.9,
-            "last_formatted": "18.10.2026"
+            "max": 1389,
+            "last_ts": 1794182399,
+            "current_best": 1389,
+            "first_ts": 1712102400
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 305.09,
-              "average_price_eur": 288.72,
-              "min_price_eur": 270.93,
-              "max_price_eur": 306.7,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 477,
-              "average_price_eur": 373.53,
-              "min_price_eur": 305.51,
+              "average_price_eur": 396.05,
+              "min_price_eur": 339,
               "max_price_eur": 477,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -3777,12 +3766,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1279.99,
-              "average_price_eur": 1203.46,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1389,
+              "average_price_eur": 1246.01,
               "min_price_eur": 1102.27,
-              "max_price_eur": 1279.99,
+              "max_price_eur": 1389,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1389,
+              "average_price_eur": 1389,
+              "min_price_eur": 1389,
+              "max_price_eur": 1389,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3793,32 +3793,21 @@
           "name": "Patriot Viper VENOM 32GB DDR5-6000 CL30",
           "mpn": "PVV532G600C30K",
           "meta": {
-            "max": 489,
             "first_ts": 1717545600,
             "min": 79.48,
-            "last_formatted": "18.10.2026",
-            "current_best": 489,
-            "last_ts": 1792367999
+            "max": 499,
+            "last_ts": 1794182399,
+            "current_best": 499,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 127.41,
-              "average_price_eur": 122.35,
-              "min_price_eur": 103.23,
-              "max_price_eur": 142.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 304,
-              "average_price_eur": 195.98,
-              "min_price_eur": 97.58,
+              "average_price_eur": 215.71,
+              "min_price_eur": 161.9,
               "max_price_eur": 304,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -3935,12 +3924,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 489,
-              "average_price_eur": 483.46,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 499,
+              "average_price_eur": 487.98,
               "min_price_eur": 473.44,
-              "max_price_eur": 489,
+              "max_price_eur": 499,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 499,
+              "average_price_eur": 499,
+              "min_price_eur": 499,
+              "max_price_eur": 499,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -3951,32 +3951,21 @@
           "name": "Patriot Viper VENOM 64GB DDR5-6000 CL30",
           "mpn": "PVV564G600C30K",
           "meta": {
-            "last_ts": 1792367999,
-            "min": 168.9,
+            "max": 1549,
+            "current_best": 1188.88,
+            "last_ts": 1794182399,
+            "last_formatted": "08.11.2026",
             "first_ts": 1717545600,
-            "current_best": 1112.19,
-            "max": 1117.7,
-            "last_formatted": "18.10.2026"
+            "min": 168.9
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 257.49,
-              "average_price_eur": 243.39,
-              "min_price_eur": 218.9,
-              "max_price_eur": 258.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 589,
-              "average_price_eur": 365.64,
-              "min_price_eur": 268.99,
+              "average_price_eur": 391.88,
+              "min_price_eur": 333,
               "max_price_eur": 589,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -4093,12 +4082,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 1112.19,
-              "average_price_eur": 1100.94,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 1298.95,
+              "average_price_eur": 1125.69,
               "min_price_eur": 1088.14,
-              "max_price_eur": 1117.7,
+              "max_price_eur": 1298.95,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 1188.88,
+              "average_price_eur": 1280.84,
+              "min_price_eur": 1188.21,
+              "max_price_eur": 1549,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -4113,28 +4113,17 @@
       "target_product_count": 10,
       "meta": {
         "first_ts": 1635120000,
-        "last_ts": 1792367999,
-        "current_best": 3660.14,
-        "last_formatted": "18.10.2026"
+        "current_best": 3925.5,
+        "last_ts": 1794182399,
+        "last_formatted": "08.11.2026"
       },
       "raw_basket_monthly": [
         {
-          "month": "2025-10",
-          "observed_days": 13,
-          "priced_days": 13,
-          "last_price_eur": 1742.95,
-          "average_price_eur": 1706.18,
-          "min_price_eur": 1654.61,
-          "max_price_eur": 1742.95,
-          "min_priced_item_count": 10,
-          "max_priced_item_count": 10
-        },
-        {
           "month": "2025-11",
-          "observed_days": 30,
-          "priced_days": 30,
+          "observed_days": 22,
+          "priced_days": 22,
           "last_price_eur": 1884.36,
-          "average_price_eur": 1756.51,
+          "average_price_eur": 1766.19,
           "min_price_eur": 1698.15,
           "max_price_eur": 1884.36,
           "min_priced_item_count": 10,
@@ -4252,12 +4241,23 @@
         },
         {
           "month": "2026-10",
-          "observed_days": 18,
-          "priced_days": 18,
-          "last_price_eur": 3653.77,
-          "average_price_eur": 3588.14,
+          "observed_days": 31,
+          "priced_days": 31,
+          "last_price_eur": 3802.2,
+          "average_price_eur": 3658.86,
           "min_price_eur": 3488.78,
-          "max_price_eur": 3676.4,
+          "max_price_eur": 3826.73,
+          "min_priced_item_count": 10,
+          "max_priced_item_count": 10
+        },
+        {
+          "month": "2026-11",
+          "observed_days": 8,
+          "priced_days": 8,
+          "last_price_eur": 3925.5,
+          "average_price_eur": 3859.95,
+          "min_price_eur": 3792.19,
+          "max_price_eur": 3925.5,
           "min_priced_item_count": 10,
           "max_priced_item_count": 10
         }
@@ -4265,138 +4265,138 @@
       "comparable_index": {
         "eligible_product_count": 10,
         "excluded_product_count": 0,
-        "baseline_start": "2025-10-19",
-        "baseline_end": "2025-11-18",
+        "baseline_start": "2025-11-09",
+        "baseline_end": "2025-12-09",
         "baseline_value": 100,
         "monthly": [
           {
-            "month": "2025-10",
-            "observed_days": 13,
-            "valid_index_days": 13,
-            "last_index": 99.95,
-            "average_index": 97.73,
-            "min_index": 94.11,
-            "max_index": 99.95,
-            "average_direct_coverage": 1
-          },
-          {
             "month": "2025-11",
-            "observed_days": 30,
-            "valid_index_days": 30,
-            "last_index": 109.37,
-            "average_index": 101.46,
-            "min_index": 98.03,
-            "max_index": 109.37,
+            "observed_days": 22,
+            "valid_index_days": 22,
+            "last_index": 104.64,
+            "average_index": 97.79,
+            "min_index": 93.98,
+            "max_index": 104.64,
             "average_direct_coverage": 1
           },
           {
             "month": "2025-12",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 137.54,
-            "average_index": 125.66,
-            "min_index": 110.04,
-            "max_index": 139.78,
+            "last_index": 131.6,
+            "average_index": 120.23,
+            "min_index": 105.29,
+            "max_index": 133.74,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-01",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 147.88,
-            "average_index": 142.33,
-            "min_index": 124.35,
-            "max_index": 148.11,
+            "last_index": 141.5,
+            "average_index": 136.18,
+            "min_index": 118.98,
+            "max_index": 141.71,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-02",
             "observed_days": 28,
             "valid_index_days": 28,
-            "last_index": 155.42,
-            "average_index": 152.21,
-            "min_index": 144.29,
-            "max_index": 155.82,
+            "last_index": 148.71,
+            "average_index": 145.64,
+            "min_index": 138.06,
+            "max_index": 149.09,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-03",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 164.85,
-            "average_index": 160.43,
-            "min_index": 150.7,
-            "max_index": 165.44,
+            "last_index": 157.74,
+            "average_index": 153.51,
+            "min_index": 144.19,
+            "max_index": 158.29,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-04",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 168.71,
-            "average_index": 166.44,
-            "min_index": 161.14,
-            "max_index": 169.95,
+            "last_index": 161.43,
+            "average_index": 159.25,
+            "min_index": 154.18,
+            "max_index": 162.62,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-05",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 177.33,
-            "average_index": 173.47,
-            "min_index": 166.93,
-            "max_index": 181.09,
+            "last_index": 169.68,
+            "average_index": 165.98,
+            "min_index": 159.72,
+            "max_index": 173.27,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-06",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 176.91,
-            "average_index": 174.01,
-            "min_index": 170.55,
-            "max_index": 178.04,
+            "last_index": 169.27,
+            "average_index": 166.49,
+            "min_index": 163.19,
+            "max_index": 170.35,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-07",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 184.61,
-            "average_index": 184.15,
-            "min_index": 175.51,
-            "max_index": 189.31,
+            "last_index": 176.63,
+            "average_index": 176.2,
+            "min_index": 167.93,
+            "max_index": 181.13,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-08",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 190.26,
-            "average_index": 190.19,
-            "min_index": 185.87,
-            "max_index": 192.94,
+            "last_index": 182.04,
+            "average_index": 181.98,
+            "min_index": 177.84,
+            "max_index": 184.6,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-09",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 204.84,
-            "average_index": 197.71,
-            "min_index": 188.56,
-            "max_index": 204.84,
+            "last_index": 195.99,
+            "average_index": 189.17,
+            "min_index": 180.42,
+            "max_index": 195.99,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-10",
-            "observed_days": 18,
-            "valid_index_days": 18,
-            "last_index": 214.86,
-            "average_index": 210.7,
-            "min_index": 204.69,
-            "max_index": 216.18,
+            "observed_days": 31,
+            "valid_index_days": 31,
+            "last_index": 214.2,
+            "average_index": 205.59,
+            "min_index": 195.85,
+            "max_index": 215.57,
+            "average_direct_coverage": 1
+          },
+          {
+            "month": "2026-11",
+            "observed_days": 8,
+            "valid_index_days": 8,
+            "last_index": 220.5,
+            "average_index": 216.93,
+            "min_index": 213.56,
+            "max_index": 220.5,
             "average_direct_coverage": 1
           }
         ]
@@ -4407,31 +4407,20 @@
           "name": "Kingston KC3000 2048GB",
           "mpn": "SKC3000D/2048G",
           "meta": {
+            "last_formatted": "08.11.2026",
+            "last_ts": 1794182399,
+            "current_best": 329.99,
             "max": 410,
             "min": 99,
-            "last_ts": 1792367999,
-            "first_ts": 1635120000,
-            "current_best": 325.99,
-            "last_formatted": "18.10.2026"
+            "first_ts": 1635120000
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 140.64,
-              "average_price_eur": 136.77,
-              "min_price_eur": 134.99,
-              "max_price_eur": 140.81,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 189.9,
-              "average_price_eur": 150.49,
+              "average_price_eur": 154.48,
               "min_price_eur": 134.9,
               "max_price_eur": 189.9,
               "min_priced_item_count": 1,
@@ -4549,12 +4538,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 325.99,
-              "average_price_eur": 317.98,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 329.99,
+              "average_price_eur": 321.67,
               "min_price_eur": 299,
-              "max_price_eur": 325.99,
+              "max_price_eur": 338.99,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 329.99,
+              "average_price_eur": 329.99,
+              "min_price_eur": 329.99,
+              "max_price_eur": 329.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -4565,33 +4565,22 @@
           "name": "Western Digital WD_BLACK SN850X 2TB",
           "mpn": "WDS200T2X0E-00BCA0",
           "meta": {
-            "last_ts": 1792367999,
-            "first_ts": 1659916800,
-            "current_best": 349,
-            "min": 99.99,
             "max": 415,
-            "last_formatted": "18.10.2026"
+            "min": 99.99,
+            "last_formatted": "08.11.2026",
+            "first_ts": 1659916800,
+            "current_best": 369,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 149.95,
-              "average_price_eur": 148.15,
-              "min_price_eur": 146.9,
-              "max_price_eur": 149.95,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 149.99,
-              "average_price_eur": 147.73,
+              "average_price_eur": 148.16,
               "min_price_eur": 139.9,
-              "max_price_eur": 150.99,
+              "max_price_eur": 149.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             },
@@ -4707,12 +4696,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 349,
-              "average_price_eur": 341.7,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 369,
+              "average_price_eur": 351.53,
               "min_price_eur": 299,
-              "max_price_eur": 349,
+              "max_price_eur": 369,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 369,
+              "average_price_eur": 369,
+              "min_price_eur": 369,
+              "max_price_eur": 369,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -4723,31 +4723,20 @@
           "name": "Samsung SSD 990 PRO 2TB",
           "mpn": "MZ-V9P2T0BW",
           "meta": {
-            "last_ts": 1792367999,
-            "current_best": 367.25,
-            "last_formatted": "18.10.2026",
             "min": 97.95,
+            "last_formatted": "08.11.2026",
+            "max": 399.9,
+            "current_best": 385,
             "first_ts": 1663632000,
-            "max": 399.9
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 154.99,
-              "average_price_eur": 144.65,
-              "min_price_eur": 97.95,
-              "max_price_eur": 157.99,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 164.9,
-              "average_price_eur": 159.28,
+              "average_price_eur": 159.9,
               "min_price_eur": 146.19,
               "max_price_eur": 170.05,
               "min_priced_item_count": 1,
@@ -4865,12 +4854,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 367,
-              "average_price_eur": 338.54,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 383.95,
+              "average_price_eur": 350.36,
               "min_price_eur": 290,
-              "max_price_eur": 367.26,
+              "max_price_eur": 383.95,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 385,
+              "average_price_eur": 380.49,
+              "min_price_eur": 349.99,
+              "max_price_eur": 385,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -4881,31 +4881,20 @@
           "name": "Lexar NM790 2TB",
           "mpn": "LNM790X002T-RNNNG",
           "meta": {
-            "last_ts": 1792367999,
-            "current_best": 309,
-            "last_formatted": "18.10.2026",
             "first_ts": 1685404800,
             "min": 86.53,
-            "max": 309
+            "max": 349,
+            "current_best": 349,
+            "last_ts": 1794182399,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 124.99,
-              "average_price_eur": 121.62,
-              "min_price_eur": 114.63,
-              "max_price_eur": 126.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 166.75,
-              "average_price_eur": 141.61,
+              "average_price_eur": 145.4,
               "min_price_eur": 118.95,
               "max_price_eur": 169.71,
               "min_priced_item_count": 1,
@@ -5023,12 +5012,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 309,
-              "average_price_eur": 298.05,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 340,
+              "average_price_eur": 305.06,
               "min_price_eur": 279.99,
-              "max_price_eur": 309,
+              "max_price_eur": 340,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 349,
+              "average_price_eur": 344.37,
+              "min_price_eur": 329.99,
+              "max_price_eur": 349,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5039,32 +5039,21 @@
           "name": "Crucial T500 2TB",
           "mpn": "CT2000T500SSD8",
           "meta": {
-            "last_ts": 1792367999,
-            "min": 125.99,
             "first_ts": 1698883200,
-            "current_best": 390.82,
-            "max": 401.07,
-            "last_formatted": "18.10.2026"
+            "min": 125.99,
+            "current_best": 509,
+            "last_ts": 1794182399,
+            "max": 509,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 147.49,
-              "average_price_eur": 147.23,
-              "min_price_eur": 146.94,
-              "max_price_eur": 147.49,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 159.99,
-              "average_price_eur": 152.41,
-              "min_price_eur": 147.49,
+              "average_price_eur": 154.04,
+              "min_price_eur": 149.29,
               "max_price_eur": 159.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -5181,12 +5170,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 390.82,
-              "average_price_eur": 391.56,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 457.9,
+              "average_price_eur": 415.05,
               "min_price_eur": 389.39,
-              "max_price_eur": 401.07,
+              "max_price_eur": 457.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 509,
+              "average_price_eur": 496.23,
+              "min_price_eur": 457.9,
+              "max_price_eur": 509,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5197,32 +5197,21 @@
           "name": "Corsair MP700 PRO 2TB",
           "mpn": "CSSD-F2000GBMP700PNH",
           "meta": {
-            "min": 209.9,
-            "first_ts": 1699488000,
             "max": 472.68,
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 385.12
+            "last_formatted": "08.11.2026",
+            "min": 209.9,
+            "last_ts": 1794182399,
+            "first_ts": 1699488000,
+            "current_best": 400
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 257,
-              "average_price_eur": 248.72,
-              "min_price_eur": 209.9,
-              "max_price_eur": 257,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 257,
-              "average_price_eur": 255.34,
-              "min_price_eur": 249.68,
+              "average_price_eur": 256.23,
+              "min_price_eur": 250.97,
               "max_price_eur": 259,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -5339,12 +5328,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 379,
-              "average_price_eur": 371.52,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 373.23,
+              "average_price_eur": 377.61,
               "min_price_eur": 364.48,
-              "max_price_eur": 382.58,
+              "max_price_eur": 399.25,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 400,
+              "average_price_eur": 378.28,
+              "min_price_eur": 373.23,
+              "max_price_eur": 400,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5355,31 +5355,20 @@
           "name": "Crucial T705 2TB",
           "mpn": "CT2000T705SSD3",
           "meta": {
-            "current_best": 414.98,
-            "last_ts": 1792367999,
-            "first_ts": 1708387200,
-            "min": 166.28,
             "max": 529.99,
-            "last_formatted": "18.10.2026"
+            "min": 166.28,
+            "last_formatted": "08.11.2026",
+            "first_ts": 1708387200,
+            "current_best": 418.95,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 196.99,
-              "average_price_eur": 192.33,
-              "min_price_eur": 166.28,
-              "max_price_eur": 197.41,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 189.99,
-              "average_price_eur": 190.37,
+              "average_price_eur": 190.86,
               "min_price_eur": 179.99,
               "max_price_eur": 199.95,
               "min_priced_item_count": 1,
@@ -5497,12 +5486,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 414.98,
-              "average_price_eur": 416.36,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 415.86,
+              "average_price_eur": 417.01,
               "min_price_eur": 412.11,
               "max_price_eur": 419,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 418.95,
+              "average_price_eur": 416.71,
+              "min_price_eur": 415.86,
+              "max_price_eur": 418.95,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5513,31 +5513,20 @@
           "name": "Samsung SSD 990 EVO Plus 2TB",
           "mpn": "MZ-V9S2T0BW",
           "meta": {
-            "max": 307.99,
+            "last_ts": 1794182399,
+            "current_best": 328.67,
             "first_ts": 1727395200,
+            "max": 329.43,
             "min": 104.1,
-            "last_formatted": "18.10.2026",
-            "current_best": 299.99,
-            "last_ts": 1792367999
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 124,
-              "average_price_eur": 123.98,
-              "min_price_eur": 123.9,
-              "max_price_eur": 124,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 139.9,
-              "average_price_eur": 130.43,
+              "average_price_eur": 133.13,
               "min_price_eur": 118.99,
               "max_price_eur": 149.9,
               "min_priced_item_count": 1,
@@ -5655,12 +5644,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 299.99,
-              "average_price_eur": 299.89,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 329.28,
+              "average_price_eur": 305.18,
               "min_price_eur": 295.07,
-              "max_price_eur": 307.99,
+              "max_price_eur": 329.43,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 328.67,
+              "average_price_eur": 326.42,
+              "min_price_eur": 309.9,
+              "max_price_eur": 329.28,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5671,31 +5671,20 @@
           "name": "Samsung SSD 9100 PRO 2TB",
           "mpn": "MZ-VAP2T0BW",
           "meta": {
-            "current_best": 418.99,
-            "last_ts": 1792367999,
-            "first_ts": 1741219200,
-            "min": 198.98,
+            "current_best": 415.99,
+            "last_ts": 1794182399,
             "max": 418.99,
-            "last_formatted": "18.10.2026"
+            "last_formatted": "08.11.2026",
+            "first_ts": 1741219200,
+            "min": 198.98
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 229.9,
-              "average_price_eur": 227.14,
-              "min_price_eur": 224.66,
-              "max_price_eur": 229.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 228.99,
-              "average_price_eur": 223.93,
+              "average_price_eur": 221.36,
               "min_price_eur": 198.98,
               "max_price_eur": 238.95,
               "min_priced_item_count": 1,
@@ -5813,12 +5802,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 418.99,
-              "average_price_eur": 392.97,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 403.99,
+              "average_price_eur": 399.72,
               "min_price_eur": 359.99,
               "max_price_eur": 418.99,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 415.99,
+              "average_price_eur": 411.65,
+              "min_price_eur": 393.29,
+              "max_price_eur": 415.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5829,31 +5829,20 @@
           "name": "Western Digital WD_BLACK SN8100 2TB",
           "mpn": "WDS200T1X0M-00CMT0",
           "meta": {
-            "last_ts": 1792367999,
-            "current_best": 399,
-            "first_ts": 1747180800,
-            "min": 189.99,
             "max": 429,
-            "last_formatted": "18.10.2026"
+            "min": 189.99,
+            "last_formatted": "08.11.2026",
+            "current_best": 419.9,
+            "first_ts": 1747180800,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 217,
-              "average_price_eur": 215.6,
-              "min_price_eur": 202.49,
-              "max_price_eur": 217,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 236.95,
-              "average_price_eur": 204.92,
+              "average_price_eur": 202.64,
               "min_price_eur": 189.99,
               "max_price_eur": 236.95,
               "min_priced_item_count": 1,
@@ -5971,12 +5960,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
+              "observed_days": 31,
+              "priced_days": 31,
               "last_price_eur": 399,
-              "average_price_eur": 419.58,
-              "min_price_eur": 399,
+              "average_price_eur": 415.66,
+              "min_price_eur": 389,
               "max_price_eur": 429,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 419.9,
+              "average_price_eur": 406.81,
+              "min_price_eur": 398.9,
+              "max_price_eur": 419.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -5990,31 +5990,20 @@
       "wishlist_url": "https://geizhals.de/wishlists/5081163",
       "target_product_count": 8,
       "meta": {
-        "current_best": 2634.45,
-        "last_formatted": "18.10.2026",
+        "last_ts": 1794182399,
+        "current_best": 2545.16,
         "first_ts": 1672704000,
-        "last_ts": 1792367999
+        "last_formatted": "08.11.2026"
       },
       "raw_basket_monthly": [
         {
-          "month": "2025-10",
-          "observed_days": 13,
-          "priced_days": 13,
-          "last_price_eur": 2698.49,
-          "average_price_eur": 2679.34,
-          "min_price_eur": 2617.12,
-          "max_price_eur": 2705.83,
-          "min_priced_item_count": 8,
-          "max_priced_item_count": 8
-        },
-        {
           "month": "2025-11",
-          "observed_days": 30,
-          "priced_days": 30,
+          "observed_days": 22,
+          "priced_days": 22,
           "last_price_eur": 2541.65,
-          "average_price_eur": 2618.49,
+          "average_price_eur": 2590.11,
           "min_price_eur": 2476.62,
-          "max_price_eur": 2702.78,
+          "max_price_eur": 2691.6,
           "min_priced_item_count": 8,
           "max_priced_item_count": 8
         },
@@ -6130,12 +6119,23 @@
         },
         {
           "month": "2026-10",
-          "observed_days": 18,
-          "priced_days": 18,
-          "last_price_eur": 2634.45,
-          "average_price_eur": 2556.74,
+          "observed_days": 31,
+          "priced_days": 31,
+          "last_price_eur": 2608.01,
+          "average_price_eur": 2581.01,
           "min_price_eur": 2474.23,
           "max_price_eur": 2637.5,
+          "min_priced_item_count": 8,
+          "max_priced_item_count": 8
+        },
+        {
+          "month": "2026-11",
+          "observed_days": 8,
+          "priced_days": 8,
+          "last_price_eur": 2533.6,
+          "average_price_eur": 2571.38,
+          "min_price_eur": 2533.6,
+          "max_price_eur": 2608.98,
           "min_priced_item_count": 8,
           "max_priced_item_count": 8
         }
@@ -6143,138 +6143,138 @@
       "comparable_index": {
         "eligible_product_count": 8,
         "excluded_product_count": 0,
-        "baseline_start": "2025-10-19",
-        "baseline_end": "2025-11-18",
+        "baseline_start": "2025-11-09",
+        "baseline_end": "2025-12-09",
         "baseline_value": 100,
         "monthly": [
           {
-            "month": "2025-10",
-            "observed_days": 13,
-            "valid_index_days": 13,
-            "last_index": 100.14,
-            "average_index": 99.35,
-            "min_index": 97.77,
-            "max_index": 100.78,
-            "average_direct_coverage": 1
-          },
-          {
             "month": "2025-11",
-            "observed_days": 30,
-            "valid_index_days": 30,
-            "last_index": 95.22,
-            "average_index": 97.1,
-            "min_index": 91.69,
-            "max_index": 100.39,
+            "observed_days": 22,
+            "valid_index_days": 22,
+            "last_index": 98.81,
+            "average_index": 99.65,
+            "min_index": 95.14,
+            "max_index": 103.68,
             "average_direct_coverage": 1
           },
           {
             "month": "2025-12",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 96.89,
-            "average_index": 96.03,
-            "min_index": 84.83,
-            "max_index": 97.88,
+            "last_index": 100.54,
+            "average_index": 99.65,
+            "min_index": 88.02,
+            "max_index": 101.56,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-01",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 99.72,
-            "average_index": 98.73,
-            "min_index": 94.36,
-            "max_index": 100.26,
+            "last_index": 103.47,
+            "average_index": 102.45,
+            "min_index": 97.91,
+            "max_index": 104.03,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-02",
             "observed_days": 28,
             "valid_index_days": 28,
-            "last_index": 97.74,
-            "average_index": 97.86,
-            "min_index": 95.89,
-            "max_index": 99.72,
+            "last_index": 101.42,
+            "average_index": 101.54,
+            "min_index": 99.5,
+            "max_index": 103.47,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-03",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 97.88,
-            "average_index": 96.68,
-            "min_index": 95.21,
-            "max_index": 97.88,
+            "last_index": 101.56,
+            "average_index": 100.32,
+            "min_index": 98.8,
+            "max_index": 101.56,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-04",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 97.05,
-            "average_index": 97.91,
-            "min_index": 95.85,
-            "max_index": 99.36,
+            "last_index": 100.71,
+            "average_index": 101.6,
+            "min_index": 99.45,
+            "max_index": 103.1,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-05",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 95.39,
-            "average_index": 95.76,
-            "min_index": 94.35,
-            "max_index": 96.69,
+            "last_index": 98.98,
+            "average_index": 99.36,
+            "min_index": 97.9,
+            "max_index": 100.33,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-06",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 93.14,
-            "average_index": 92.8,
-            "min_index": 88.08,
-            "max_index": 94.95,
+            "last_index": 96.64,
+            "average_index": 96.29,
+            "min_index": 91.39,
+            "max_index": 98.53,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-07",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 93.71,
-            "average_index": 93.56,
-            "min_index": 92.05,
-            "max_index": 95.65,
+            "last_index": 97.24,
+            "average_index": 97.09,
+            "min_index": 95.52,
+            "max_index": 99.25,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-08",
             "observed_days": 31,
             "valid_index_days": 31,
-            "last_index": 94.75,
-            "average_index": 94.62,
-            "min_index": 92.79,
-            "max_index": 95.95,
+            "last_index": 98.32,
+            "average_index": 98.18,
+            "min_index": 96.28,
+            "max_index": 99.56,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-09",
             "observed_days": 30,
             "valid_index_days": 30,
-            "last_index": 96.75,
-            "average_index": 95.75,
-            "min_index": 94.28,
-            "max_index": 96.75,
+            "last_index": 100.39,
+            "average_index": 99.36,
+            "min_index": 97.83,
+            "max_index": 100.39,
             "average_direct_coverage": 1
           },
           {
             "month": "2026-10",
-            "observed_days": 18,
-            "valid_index_days": 18,
-            "last_index": 99.71,
-            "average_index": 96.94,
-            "min_index": 94.55,
-            "max_index": 99.86,
+            "observed_days": 31,
+            "valid_index_days": 31,
+            "last_index": 102.71,
+            "average_index": 101.59,
+            "min_index": 98.11,
+            "max_index": 103.63,
+            "average_direct_coverage": 1
+          },
+          {
+            "month": "2026-11",
+            "observed_days": 8,
+            "valid_index_days": 8,
+            "last_index": 100.15,
+            "average_index": 101.48,
+            "min_index": 100.15,
+            "max_index": 102.6,
             "average_direct_coverage": 1
           }
         ]
@@ -6285,31 +6285,20 @@
           "name": "AMD Ryzen 5 7600 boxed",
           "mpn": "100-100001015BOX",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "max": 275.9,
-            "min": 131.88,
-            "last_ts": 1792367999,
             "first_ts": 1672704000,
-            "current_best": 169.64
+            "min": 131.88,
+            "max": 275.9,
+            "last_ts": 1794182399,
+            "current_best": 171.99,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 166.9,
-              "average_price_eur": 167.69,
-              "min_price_eur": 166.9,
-              "max_price_eur": 168,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 158.9,
-              "average_price_eur": 162.07,
+              "average_price_eur": 160.31,
               "min_price_eur": 154.9,
               "max_price_eur": 166.9,
               "min_priced_item_count": 1,
@@ -6427,12 +6416,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 169.64,
-              "average_price_eur": 161.57,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 169.65,
+              "average_price_eur": 164.72,
               "min_price_eur": 152.01,
-              "max_price_eur": 169.64,
+              "max_price_eur": 169.65,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 171.99,
+              "average_price_eur": 171.93,
+              "min_price_eur": 171.83,
+              "max_price_eur": 171.99,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -6443,31 +6443,20 @@
           "name": "Intel Core i5-14600K boxed",
           "mpn": "BX8071514600K",
           "meta": {
-            "last_ts": 1792367999,
-            "current_best": 249.2,
-            "last_formatted": "18.10.2026",
+            "max": 349.9,
             "min": 139.99,
+            "last_formatted": "08.11.2026",
             "first_ts": 1697414400,
-            "max": 349.9
+            "current_best": 251.48,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 209.9,
-              "average_price_eur": 192.41,
-              "min_price_eur": 169,
-              "max_price_eur": 209.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 216.04,
-              "average_price_eur": 198.1,
+              "average_price_eur": 195.05,
               "min_price_eur": 174.99,
               "max_price_eur": 216.04,
               "min_priced_item_count": 1,
@@ -6585,12 +6574,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
+              "observed_days": 31,
+              "priced_days": 31,
               "last_price_eur": 249.2,
-              "average_price_eur": 245.47,
+              "average_price_eur": 246.68,
               "min_price_eur": 242.17,
               "max_price_eur": 252.25,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 239.9,
+              "average_price_eur": 241.06,
+              "min_price_eur": 239.9,
+              "max_price_eur": 249.2,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -6601,33 +6601,22 @@
           "name": "AMD Ryzen 5 9600X boxed",
           "mpn": "100-100001405WOF",
           "meta": {
-            "current_best": 179,
-            "last_ts": 1792367999,
-            "first_ts": 1721606400,
-            "min": 142.45,
             "max": 338.49,
-            "last_formatted": "18.10.2026"
+            "min": 142.45,
+            "last_formatted": "08.11.2026",
+            "first_ts": 1721606400,
+            "current_best": 164,
+            "last_ts": 1794182399
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 188.99,
-              "average_price_eur": 186.48,
-              "min_price_eur": 179.9,
-              "max_price_eur": 189.99,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 186.87,
-              "average_price_eur": 187.26,
+              "average_price_eur": 186.41,
               "min_price_eur": 179.89,
-              "max_price_eur": 193.98,
+              "max_price_eur": 188.97,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             },
@@ -6743,12 +6732,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 179,
-              "average_price_eur": 173.06,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 174.61,
+              "average_price_eur": 174.79,
               "min_price_eur": 164.99,
               "max_price_eur": 179,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 164,
+              "average_price_eur": 170.25,
+              "min_price_eur": 164,
+              "max_price_eur": 174.03,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -6759,31 +6759,20 @@
           "name": "Intel Core Ultra 9 285K boxed",
           "mpn": "BX80768285K",
           "meta": {
-            "min": 435.01,
+            "last_ts": 1794182399,
             "first_ts": 1728518400,
+            "current_best": 528.96,
             "max": 688,
-            "last_ts": 1792367999,
-            "last_formatted": "18.10.2026",
-            "current_best": 529.43
+            "last_formatted": "08.11.2026",
+            "min": 435.01
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 538,
-              "average_price_eur": 532.86,
-              "min_price_eur": 528.42,
-              "max_price_eur": 538.01,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 489.9,
-              "average_price_eur": 519.07,
+              "average_price_eur": 512.18,
               "min_price_eur": 481.9,
               "max_price_eur": 538.01,
               "min_priced_item_count": 1,
@@ -6901,12 +6890,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 529.43,
-              "average_price_eur": 521.75,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 529.42,
+              "average_price_eur": 524.97,
               "min_price_eur": 499,
               "max_price_eur": 529.43,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 528.98,
+              "average_price_eur": 523.46,
+              "min_price_eur": 495,
+              "max_price_eur": 529.42,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -6917,31 +6917,20 @@
           "name": "Intel Core Ultra 7 265K boxed",
           "mpn": "BX80768265K",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "first_ts": 1728518400,
-            "last_ts": 1792367999,
-            "min": 238.32,
             "current_best": 309,
-            "max": 439.9
+            "last_ts": 1794182399,
+            "max": 439.9,
+            "last_formatted": "08.11.2026",
+            "first_ts": 1728518400,
+            "min": 238.32
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 284.9,
-              "average_price_eur": 285.65,
-              "min_price_eur": 284.9,
-              "max_price_eur": 285.79,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 277.05,
-              "average_price_eur": 278.14,
+              "average_price_eur": 275.39,
               "min_price_eur": 243.03,
               "max_price_eur": 288.79,
               "min_priced_item_count": 1,
@@ -7059,11 +7048,22 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 308.32,
+              "average_price_eur": 308.98,
+              "min_price_eur": 308.32,
+              "max_price_eur": 309,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
               "last_price_eur": 309,
-              "average_price_eur": 309,
-              "min_price_eur": 309,
+              "average_price_eur": 308.73,
+              "min_price_eur": 308.29,
               "max_price_eur": 309,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
@@ -7075,31 +7075,20 @@
           "name": "Intel Core Ultra 5 245K boxed",
           "mpn": "BX80768245K",
           "meta": {
-            "min": 153.81,
-            "first_ts": 1728518400,
+            "last_formatted": "08.11.2026",
+            "last_ts": 1794182399,
+            "current_best": 189.9,
             "max": 334.9,
-            "last_ts": 1792367999,
-            "current_best": 186.9,
-            "last_formatted": "18.10.2026"
+            "min": 153.81,
+            "first_ts": 1728518400
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 193.9,
-              "average_price_eur": 206.45,
-              "min_price_eur": 193.9,
-              "max_price_eur": 209,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 174,
-              "average_price_eur": 188.09,
+              "average_price_eur": 185.98,
               "min_price_eur": 168.89,
               "max_price_eur": 199.9,
               "min_priced_item_count": 1,
@@ -7217,12 +7206,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 186.9,
-              "average_price_eur": 185.73,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 189.9,
+              "average_price_eur": 187.61,
               "min_price_eur": 184.9,
-              "max_price_eur": 186.9,
+              "max_price_eur": 190.9,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 189.9,
+              "average_price_eur": 190.15,
+              "min_price_eur": 189.9,
+              "max_price_eur": 190.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -7233,33 +7233,22 @@
           "name": "AMD Ryzen 7 9800X3D boxed",
           "mpn": "100-100001084WOF",
           "meta": {
-            "last_formatted": "18.10.2026",
-            "max": 749,
             "first_ts": 1730505600,
-            "last_ts": 1792367999,
-            "current_best": 407.25,
-            "min": 349.9
+            "min": 349.9,
+            "max": 749,
+            "last_ts": 1794182399,
+            "current_best": 379,
+            "last_formatted": "08.11.2026"
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 448,
-              "average_price_eur": 439.76,
-              "min_price_eur": 366,
-              "max_price_eur": 448.39,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 419.89,
-              "average_price_eur": 433.99,
+              "average_price_eur": 428.89,
               "min_price_eur": 413,
-              "max_price_eur": 448,
+              "max_price_eur": 447.9,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             },
@@ -7375,12 +7364,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 407.25,
-              "average_price_eur": 384.69,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 399,
+              "average_price_eur": 391.49,
               "min_price_eur": 367.99,
               "max_price_eur": 407.25,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 379,
+              "average_price_eur": 392.53,
+              "min_price_eur": 379,
+              "max_price_eur": 403.27,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
@@ -7391,31 +7391,20 @@
           "name": "AMD Ryzen 9 9950X3D boxed",
           "mpn": "100-100000719WOF",
           "meta": {
-            "min": 539.99,
             "first_ts": 1741737600,
-            "max": 799,
-            "last_ts": 1792367999,
-            "current_best": 604.03,
-            "last_formatted": "18.10.2026"
+            "current_best": 550.83,
+            "last_ts": 1794182399,
+            "min": 539.99,
+            "last_formatted": "08.11.2026",
+            "max": 799
           },
           "monthly": [
             {
-              "month": "2025-10",
-              "observed_days": 13,
-              "priced_days": 13,
-              "last_price_eur": 667.9,
-              "average_price_eur": 668.03,
-              "min_price_eur": 667.9,
-              "max_price_eur": 668.9,
-              "min_priced_item_count": 1,
-              "max_priced_item_count": 1
-            },
-            {
               "month": "2025-11",
-              "observed_days": 30,
-              "priced_days": 30,
+              "observed_days": 22,
+              "priced_days": 22,
               "last_price_eur": 619,
-              "average_price_eur": 651.77,
+              "average_price_eur": 645.9,
               "min_price_eur": 619,
               "max_price_eur": 667.9,
               "min_priced_item_count": 1,
@@ -7533,12 +7522,23 @@
             },
             {
               "month": "2026-10",
-              "observed_days": 18,
-              "priced_days": 18,
-              "last_price_eur": 604.03,
-              "average_price_eur": 575.46,
+              "observed_days": 31,
+              "priced_days": 31,
+              "last_price_eur": 587.91,
+              "average_price_eur": 581.78,
               "min_price_eur": 539.99,
               "max_price_eur": 604.03,
+              "min_priced_item_count": 1,
+              "max_priced_item_count": 1
+            },
+            {
+              "month": "2026-11",
+              "observed_days": 8,
+              "priced_days": 8,
+              "last_price_eur": 550.83,
+              "average_price_eur": 573.26,
+              "min_price_eur": 550.61,
+              "max_price_eur": 588.16,
               "min_priced_item_count": 1,
               "max_priced_item_count": 1
             }
