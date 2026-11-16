@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-09",
+  "snapshot_date": "2026-11-16",
   "version": 1,
   "period_start": "2025-09",
   "period_end": "2026-09",
@@ -140,6 +140,11 @@
         {
           "period": "2026-09",
           "value": 38.549,
+          "status": "direct_observation"
+        },
+        {
+          "period": "2026-10",
+          "value": 38.761,
           "status": "direct_observation"
         }
       ]
@@ -368,7 +373,7 @@
         {
           "period": "2026-06",
           "value": 29.859,
-          "status": "preliminary"
+          "status": "direct_observation"
         },
         {
           "period": "2026-07",
@@ -377,12 +382,17 @@
         },
         {
           "period": "2026-08",
-          "value": 28.541,
+          "value": 28.569,
           "status": "preliminary"
         },
         {
           "period": "2026-09",
-          "value": 28.801,
+          "value": 28.81,
+          "status": "preliminary"
+        },
+        {
+          "period": "2026-10",
+          "value": 28.852,
           "status": "preliminary"
         }
       ]
@@ -908,21 +918,21 @@
       "grade": "A",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/cpi/factsheets/personal-computers.htm",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-11-16"
     },
     {
       "id": "eurostat-hicp-computers",
       "grade": "A",
       "publisher": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-11-16"
     },
     {
       "id": "bls-semiconductor-ppi",
       "grade": "A",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ppi/data-retrieval-guide/home.htm",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-11-16"
     },
     {
       "id": "sec-xbrl-companyfacts",

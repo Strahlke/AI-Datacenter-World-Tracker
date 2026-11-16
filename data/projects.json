@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-09",
+  "snapshot_date": "2026-11-16",
   "scope": "Globaler, quellenbelegter Bestand grosser AI-Rechenzentren, Campusprogramme und klar gekennzeichneter AI-Compute-Deployments. Keine Vollerhebung; Programme und einzelne Standorte werden nicht addiert.",
   "method": {
     "status_method_de": "Status nur nach oeffentlich belegtem physischem Meilenstein. 'On track' erfordert ein publiziertes Zieldatum und einen aktuellen, vergleichbaren Fortschrittsnachweis.",
@@ -5385,6 +5385,73 @@
         },
         "score": 54,
         "band": "regional",
+        "metric_coverage": 0.45,
+        "method_version": "1.0"
+      }
+    },
+    {
+      "id": "fermi-project-matador",
+      "name": "Fermi Project Matador",
+      "operator": "Fermi America",
+      "partners": "Unbenannter Investment-Grade-Hyperscaler; frueher TensorWave",
+      "country": "USA",
+      "iso3": "USA",
+      "region": "Nordamerika",
+      "location": "Carson County bei Amarillo, Texas",
+      "lat": 35.2,
+      "lon": -101.55,
+      "location_precision": "County-/Projektregion; keine exakte Parzellenkoordinate",
+      "record_type": "facility",
+      "current_status": "under_construction",
+      "realization": "in_progress",
+      "schedule": "on_track",
+      "confidence": "high",
+      "planned_capacity": "Initial 600 MW powered land fuer einen Hyperscaler ab 2027; Gesamtcampus als 17-GW-Private-Grid-Vision",
+      "investment": "Rund 200 Mio. USD Kundenbeitrag zur Entwicklung der 600-MW-Phase; kein vollstaendiges Projekt-CapEx",
+      "announced": "2025",
+      "target_live": "erste 600-MW-Leistung ab 2027",
+      "actual_live": null,
+      "latest_update": "Fermi meldet neue Vereinbarungen mit einem Investment-Grade-Hyperscaler fuer 600 MW ab 2027 und dokumentiert aktive Erd-, Gas-, Wasser- und Zaunarbeiten. Der fruehere 222-MW-TensorWave-Lease wurde beendet und bleibt in der Historie erhalten.",
+      "last_checked": "2026-11-16",
+      "history": [
+        {
+          "date": "2026-08",
+          "status": "under_construction",
+          "text": "222-MW-Build-to-suit-Lease mit TensorWave fuer die zweite Jahreshälfte 2027 vereinbart."
+        },
+        {
+          "date": "2026-11-12",
+          "status": "under_construction",
+          "text": "TensorWave-Lease beendet; neue Vereinbarungen mit Investment-Grade-Hyperscaler fuer initial 600 MW ab 2027. Rund 300 Acres sind geraeumt, Gas- und Wasserleitungen werden installiert."
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-11-12",
+          "grade": "A",
+          "publisher": "U.S. SEC / Fermi",
+          "title": "Fermi Q3 2026 earnings release",
+          "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm"
+        },
+        {
+          "date": "2026-11-12",
+          "grade": "A",
+          "publisher": "Fermi America",
+          "title": "Project Matador site progress",
+          "url": "https://investor.fermiamerica.com/"
+        }
+      ],
+      "impact": {
+        "power_mw": 600,
+        "investment_usd_bn": null,
+        "investment_value_type": null,
+        "investment_countable": false,
+        "accelerator_count": null,
+        "component_scores": {
+          "power": 75.1
+        },
+        "score": 75,
+        "band": "mega",
         "metric_coverage": 0.45,
         "method_version": "1.0"
       }

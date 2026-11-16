@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-09",
+  "snapshot_date": "2026-11-16",
   "version": 2,
   "name_de": "Consumer Hardwarekosten-Druckindex",
   "name_en": "Consumer Hardware Cost Pressure Index",
@@ -11,8 +11,8 @@
   "confidence": "medium",
   "retail_grade": false,
   "history_file": "hardware-history.json",
-  "summary_de": "CHPI 77,3: steigender Preisdruck bei mittlerer Konfidenz. September ist der letzte vollstaendig bewertbare Monat. Retail ist auf L2 kalibriert; fuer den 9. November fehlt mangels verbundener Browsererfassung ein neuer Geizhals-Wochensnapshot.",
-  "summary_en": "CHPI 77.3: rising price pressure at medium confidence. September is the latest fully scorable month. Retail is calibrated at L2; a new Geizhals weekly snapshot for 9 November is missing because no connected browser capture was available.",
+  "summary_de": "CHPI 77,3: steigender Preisdruck bei mittlerer Konfidenz. September bleibt der letzte vollstaendig bewertbare Monat; BLS Oktober ist erfasst, Eurostat Oktober noch nicht veroeffentlicht. Retail bleibt L2, aber der aktuelle Geizhals-Wochensnapshot fehlt ohne verbundene Browsersitzung.",
+  "summary_en": "CHPI 77.3: rising price pressure at medium confidence. September remains the latest fully scorable month; October BLS is recorded while October Eurostat is not yet released. Retail remains L2, but the current Geizhals weekly snapshot is missing without a connected browser session.",
   "purpose_de": "Misst den Preisdruck, den private Kaeufer bei GPUs, CPUs, Arbeitsspeicher und SSDs in den kommenden Wochen und Monaten erwarten koennen.",
   "purpose_en": "Measures the price pressure private buyers may face for GPUs, CPUs, memory and SSDs over the coming weeks and months.",
   "scale": {
@@ -233,7 +233,7 @@
       "title": "How BLS measures price change for computers and peripherals",
       "url": "https://www.bls.gov/cpi/factsheets/personal-computers.htm",
       "use_for": "Qualitaetsbereinigter offizieller Kontrollindex fuer Computerpreise",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-11-16"
     },
     {
       "id": "eurostat-hicp-computers",
@@ -242,7 +242,7 @@
       "title": "HICP ECOICOP v2 monthly index for personal computers",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
       "use_for": "Direkt beobachteter Personal-Computer-Preisindex fuer den Euroraum",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-11-16"
     },
     {
       "id": "bls-semiconductor-ppi",
@@ -251,7 +251,7 @@
       "title": "PPI industry series: Semiconductor and related device manufacturing",
       "url": "https://www.bls.gov/ppi/data-retrieval-guide/home.htm",
       "use_for": "Amtlicher breiter Upstream-Preisproxy fuer die Halbleiterfertigung",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-11-16"
     },
     {
       "id": "sec-xbrl-companyfacts",
@@ -581,6 +581,32 @@
       "interpretation_de": "Belastbares Fruehsignal mit klaren Realisierungsrisiken; kein direkter Consumer-Preisbeleg.",
       "interpretation_en": "Strong early signal with explicit delivery risks; not direct consumer-price evidence.",
       "source_url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/",
+      "grade": "A"
+    },
+    {
+      "id": "fermi-matador-2026-11-12",
+      "date": "2026-11-12",
+      "direction": "mixed",
+      "title_de": "Matador ersetzt 222-MW-Lease durch 600-MW-Hyperscaler-Phase",
+      "title_en": "Matador replaces 222MW lease with 600MW hyperscaler phase",
+      "reading_de": "TensorWave-Vertrag beendet; neuer Investment-Grade-Hyperscaler finanziert die Entwicklung einer initialen 600-MW-Phase fuer 2027 mit rund 200 Mio. USD vor.",
+      "reading_en": "TensorWave agreement terminated; a new investment-grade hyperscaler advances about USD 200m toward an initial 600MW phase for 2027.",
+      "interpretation_de": "Starkes Nachfrage- und Baufortschrittssignal, zugleich sichtbares Gegenparteien- und Vertragsrisiko; kein direkter Consumer-Preisbeleg.",
+      "interpretation_en": "Strong demand and construction signal with visible counterparty and contract risk; not direct consumer-price evidence.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
+      "grade": "A"
+    },
+    {
+      "id": "gcore-kazakhstan-2026-11-12",
+      "date": "2026-11-12",
+      "direction": "demand_up",
+      "title_de": "Kasachstan prueft 100-MW-GPU-Campus",
+      "title_en": "Kazakhstan explores 100MW GPU campus",
+      "reading_de": "Gcore und TengriAI planen per MoU bis zu 100 MW in Phasen 2027–2029; Standort und Baubeginn fehlen.",
+      "reading_en": "Gcore and TengriAI plan up to 100MW in phases from 2027 to 2029 under an MoU; site and construction start are not disclosed.",
+      "interpretation_de": "Fruehes regionales Nachfrage- und Souveraenitaetssignal, aber noch kein Bau- oder Consumer-Preisbeleg.",
+      "interpretation_en": "Early regional demand and sovereignty signal, but not yet construction or consumer-price evidence.",
+      "source_url": "https://gcore.com/press-releases/gcore-tengriai-ai-data-center-kazakhstan",
       "grade": "A"
     }
   ]

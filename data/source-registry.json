@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-09",
+  "snapshot_date": "2026-11-16",
   "version": 1,
   "scope": "Recherchequellen fuer grosse, oeffentlich dokumentierte KI-Rechenzentren und AI-Factory-Programme weltweit.",
   "method": {
@@ -2237,6 +2237,63 @@
       "access": "web",
       "max_grade": "A",
       "last_verified": "2026-11-09"
+    },
+    {
+      "id": "fermi-investor-relations",
+      "name": "Fermi America Investor Relations",
+      "publisher": "Fermi America",
+      "url": "https://investor.fermiamerica.com/",
+      "geography": "USA",
+      "signals": [
+        "Project Matador",
+        "tenant agreements",
+        "power capacity",
+        "construction progress"
+      ],
+      "search_hints": [
+        "Project Matador",
+        "MW",
+        "hyperscaler",
+        "site progress"
+      ],
+      "use_for": "Project-Matador-Tenants, Baufortschritt, Leistung und Terminrisiken pruefen.",
+      "caveat": "Private-Grid-Gesamtvision, konkrete Tenant-Phase und Data-Center-IT-Last getrennt halten.",
+      "queue": "hard_reference",
+      "category": "operator_primary_disclosure",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-16"
+    },
+    {
+      "id": "gcore-press-releases",
+      "name": "Gcore Press Releases",
+      "publisher": "Gcore",
+      "url": "https://gcore.com/press-releases",
+      "geography": "Global",
+      "signals": [
+        "GPU data centers",
+        "AI cloud deployments",
+        "operations"
+      ],
+      "search_hints": [
+        "GPU data center",
+        "MW",
+        "AI Factory",
+        "operational"
+      ],
+      "use_for": "Gcore-GPU-Standorte und Projektfortschritt pruefen.",
+      "caveat": "MoUs bleiben geplant, bis Standort, Genehmigung oder Baufortschritt belegt sind.",
+      "queue": "hard_reference",
+      "category": "operator_primary_disclosure",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-16"
     }
   ]
 }
