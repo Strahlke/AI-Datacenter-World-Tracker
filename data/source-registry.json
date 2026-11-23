@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-16",
+  "snapshot_date": "2026-11-23",
   "version": 1,
   "scope": "Recherchequellen fuer grosse, oeffentlich dokumentierte KI-Rechenzentren und AI-Factory-Programme weltweit.",
   "method": {
@@ -2294,6 +2294,94 @@
       "access": "web",
       "max_grade": "A",
       "last_verified": "2026-11-16"
+    },
+    {
+      "id": "hyperscale-data-sec",
+      "name": "Hyperscale Data SEC filings",
+      "publisher": "Hyperscale Data / U.S. SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/",
+      "geography": "USA",
+      "signals": [
+        "Michigan AI campus",
+        "commissioning",
+        "MW",
+        "customer contract"
+      ],
+      "search_hints": [
+        "Michigan",
+        "AI capacity",
+        "MW",
+        "commissioning"
+      ],
+      "use_for": "Dowagiac-Ausbau, Inbetriebnahme und Kundenbetrieb pruefen.",
+      "caveat": "Vertragswert ist kein Standort-CapEx; zusaetzliche 32 MW sind nur eine Option.",
+      "queue": "hard_reference",
+      "category": "operator_primary_disclosure",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-23"
+    },
+    {
+      "id": "larsen-toubro-ai-infrastructure",
+      "name": "Larsen & Toubro AI infrastructure releases",
+      "publisher": "Larsen & Toubro",
+      "url": "https://www.larsentoubro.com/pressreleases/",
+      "geography": "Indien",
+      "signals": [
+        "LTN Compute",
+        "AI Factory",
+        "GPU cluster",
+        "Chennai"
+      ],
+      "search_hints": [
+        "LTN Compute",
+        "GPU",
+        "Chennai",
+        "AI Factory"
+      ],
+      "use_for": "LTN-Compute-Deployments, Clusterumfang und Betriebsstart pruefen.",
+      "caveat": "Auftragsklassen und Clusterziele nicht als realisierte Standortinvestition behandeln.",
+      "queue": "hard_reference",
+      "category": "operator_primary_disclosure",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-23"
+    },
+    {
+      "id": "alpha-digital-voltz-sec",
+      "name": "Alpha Digital Voltz SEC filings",
+      "publisher": "Alpha Digital Voltz / U.S. SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1985554/",
+      "geography": "Dominikanische Republik",
+      "signals": [
+        "Barahona",
+        "site control",
+        "permitting",
+        "power",
+        "tenant"
+      ],
+      "search_hints": [
+        "Barahona",
+        "AI data center",
+        "MW",
+        "site control"
+      ],
+      "use_for": "Barahona-Landrechte, Machbarkeit, Genehmigungen, Finanzierung und Tenant pruefen.",
+      "caveat": "Stage 0 mit unverified Site-Control; Management-CapEx und 5-GW-Plattformvision nicht als realisiert zaehlen.",
+      "queue": "hard_reference",
+      "category": "regulatory_filing",
+      "priority": "core",
+      "recommended_cadence": "weekly",
+      "run_schedule": "every_week",
+      "access": "web",
+      "max_grade": "A",
+      "last_verified": "2026-11-23"
     }
   ]
 }

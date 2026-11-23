@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-16",
+  "snapshot_date": "2026-11-23",
   "scope": "Globaler, quellenbelegter Bestand grosser AI-Rechenzentren, Campusprogramme und klar gekennzeichneter AI-Compute-Deployments. Keine Vollerhebung; Programme und einzelne Standorte werden nicht addiert.",
   "method": {
     "status_method_de": "Status nur nach oeffentlich belegtem physischem Meilenstein. 'On track' erfordert ein publiziertes Zieldatum und einen aktuellen, vergleichbaren Fortschrittsnachweis.",
@@ -5451,6 +5451,188 @@
           "power": 75.1
         },
         "score": 75,
+        "band": "mega",
+        "metric_coverage": 0.45,
+        "method_version": "1.0"
+      }
+    },
+    {
+      "id": "hyperscale-data-dowagiac-michigan",
+      "name": "Hyperscale Data Michigan AI Campus",
+      "operator": "Hyperscale Data / Alliance Cloud Services",
+      "partners": "Unbenannter kalifornischer Neocloud-Kunde",
+      "country": "USA",
+      "iso3": "USA",
+      "region": "Nordamerika",
+      "location": "Dowagiac, Michigan",
+      "lat": 41.9842,
+      "lon": -86.1086,
+      "location_precision": "Stadt-/Campusniveau; exakte Gebaeudekoordinate nicht offengelegt",
+      "record_type": "facility",
+      "current_status": "under_construction",
+      "realization": "in_progress",
+      "schedule": "on_track",
+      "confidence": "high",
+      "planned_capacity": "20 MW kritische AI-Compute-Kapazitaet in zwei 10-MW-Stufen; Kunde hat ein Erstangebotsrecht auf weitere 32 MW",
+      "investment": "Kein Projekt-CapEx offengelegt; Vertragswert bis ca. 1,2 Mrd. USD ueber 20 Jahre fuer 20 MW, nicht als Standortinvestition gezaehlt",
+      "announced": "2026",
+      "target_live": "10 MW im Dezember 2026; weitere 10 MW bis Ende Maerz 2027",
+      "actual_live": null,
+      "latest_update": "Hyperscale Data meldet die laufende Inbetriebnahme der ersten 10 MW fuer einen Neocloud-Kunden im Dezember 2026. Der Bitcoin-Betrieb endete am 1. September; weitere 10 MW bleiben fuer Maerz 2027 geplant.",
+      "last_checked": "2026-11-23",
+      "history": [
+        {
+          "date": "2026-09-01",
+          "status": "under_construction",
+          "text": "Bitcoin-Mining am Standort beendet und Umbau auf AI-Infrastrukturdienste fortgesetzt."
+        },
+        {
+          "date": "2026-11-19",
+          "status": "under_construction",
+          "text": "Erste 10 MW laut SEC-Mitteilung weiterhin fuer Dezember 2026 auf Kurs; zweite 10 MW bis Ende Maerz 2027."
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-11-19",
+          "grade": "A",
+          "publisher": "U.S. SEC / Hyperscale Data",
+          "title": "Hyperscale Data Q3 2026 results and Michigan AI development",
+          "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014587/ex99_1.htm"
+        }
+      ],
+      "impact": {
+        "power_mw": 20,
+        "investment_usd_bn": null,
+        "investment_value_type": null,
+        "investment_countable": false,
+        "accelerator_count": null,
+        "component_scores": {
+          "power": 35.7
+        },
+        "score": 36,
+        "band": "regional",
+        "metric_coverage": 0.45,
+        "method_version": "1.0"
+      }
+    },
+    {
+      "id": "ltn-compute-chennai-ai-factory",
+      "name": "LTN Compute Chennai AI Factory",
+      "operator": "LTN Compute / Vyoma.AI (L&T Group)",
+      "partners": "Unbenannter Inference-Infrastruktur-Anbieter; NVIDIA",
+      "country": "Indien",
+      "iso3": "IND",
+      "region": "Asien",
+      "location": "Chennai, Tamil Nadu",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "location_precision": "Stadtniveau; konkrete Campusparzelle nicht offengelegt",
+      "record_type": "ai_factory_compute_deployment",
+      "current_status": "planned",
+      "realization": "planned",
+      "schedule": "not_assessable",
+      "confidence": "high",
+      "planned_capacity": "10.000-GPU-Cluster; zusaetzliche NVIDIA-B300-GPUs im neuen Kundenauftrag, deren Teilmenge nicht offengelegt ist",
+      "investment": "Auftragsklasse von L&T als large bezeichnet; exakter Wert und Standort-CapEx nicht offengelegt",
+      "announced": "2026-11-23",
+      "target_live": null,
+      "actual_live": null,
+      "latest_update": "LTN Compute hat einen mehrjaehrigen Auftrag zur Bereitstellung zusaetzlicher NVIDIA-B300-GPUs am Chennai-Campus erhalten. Der Cluster soll Training, Fine-Tuning und kommerzielle Inferenz bedienen; ein physischer Inbetriebnahmebeleg oder Termin fehlt.",
+      "last_checked": "2026-11-23",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "status": "planned",
+          "text": "Mehrjaehriger Auftrag fuer zusaetzliche B300-GPUs als Teil eines 10.000-GPU-AI-Factory-Clusters bekanntgegeben."
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-11-23",
+          "grade": "A",
+          "publisher": "Larsen & Toubro",
+          "title": "Larsen & Toubro Secures Large Order for Deploying AI Cluster",
+          "url": "https://www.larsentoubro.com/pressreleases/2026/2026-11-23-larsen-toubro-secures-large-order-for-deploying-ai-cluster"
+        }
+      ],
+      "impact": {
+        "power_mw": null,
+        "investment_usd_bn": null,
+        "investment_value_type": null,
+        "investment_countable": false,
+        "accelerator_count": 10000,
+        "component_scores": {
+          "accelerators": 66.7
+        },
+        "score": 67,
+      "band": "strategic",
+        "metric_coverage": 0.2,
+        "method_version": "1.0"
+      }
+    },
+    {
+      "id": "alpha-digital-voltz-barahona",
+      "name": "Barahona AI Data Center Campus",
+      "operator": "Alpha Digital Voltz / Altalab Gulf Demand",
+      "partners": null,
+      "country": "Dominikanische Republik",
+      "iso3": "DOM",
+      "region": "Lateinamerika",
+      "location": "Barahona, Dominikanische Republik",
+      "lat": 18.2085,
+      "lon": -71.1008,
+      "location_precision": "Stadt-/Provinzniveau; sechs erste Parzellen beschrieben, Site-Control noch nicht verifiziert",
+      "record_type": "facility",
+      "current_status": "planned",
+      "realization": "planned",
+      "schedule": "not_assessable",
+      "confidence": "medium",
+      "planned_capacity": "Bis zu 1.000 MW kritische IT-Last in vier 250-MW-Phasen; uebergeordnete Plattformvision bis 5 GW",
+      "investment": "13,2 Mrd. USD Managementschaetzung, unverified; nicht als belastbare Standortinvestition gezaehlt",
+      "announced": "2026-11-16",
+      "target_live": null,
+      "actual_live": null,
+      "latest_update": "Ein SEC-S-1 beschreibt einen 1-GW-AI-Campus in Barahona, derzeit in Stage 0. Die ersten sechs Parzellen sind identifiziert, Landrechte aber nicht verifiziert; Machbarkeit, Umwelt-, Wasser-, Gas- und Netzstudien sowie Genehmigungen stehen aus.",
+      "last_checked": "2026-11-23",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "status": "planned",
+          "text": "Entwicklungsvereinbarung fuer den ersten bis zu 1.000-MW-Campus geschlossen; Site-Control und technische Machbarkeit bleiben unbestaetigt."
+        },
+        {
+          "date": "2026-11-20",
+          "status": "planned",
+          "text": "SEC-S-1 legt Stage 0, vier 250-MW-Phasen und wesentliche Land-, Energie-, Genehmigungs- und Tenant-Risiken offen."
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-11-20",
+          "grade": "A",
+          "publisher": "U.S. SEC / Alpha Digital Voltz",
+          "title": "Alpha Digital Voltz S-1 – Barahona AI Data Center Campus",
+          "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826008986/alphadig_s1.htm"
+        },
+        {
+          "date": "2026-11-16",
+          "grade": "A",
+          "publisher": "U.S. SEC / Alpha Digital Voltz",
+          "title": "Development Management Agreement – Barahona AI Data Center Platform",
+          "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826008986/alphadig_ex1004.htm"
+        }
+      ],
+      "impact": {
+        "power_mw": 1000,
+        "investment_usd_bn": null,
+        "investment_value_type": null,
+        "investment_countable": false,
+        "accelerator_count": null,
+        "component_scores": {
+          "power": 81.1
+        },
+        "score": 81,
         "band": "mega",
         "metric_coverage": 0.45,
         "method_version": "1.0"

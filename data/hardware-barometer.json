@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-16",
+  "snapshot_date": "2026-11-23",
   "version": 2,
   "name_de": "Consumer Hardwarekosten-Druckindex",
   "name_en": "Consumer Hardware Cost Pressure Index",
@@ -11,8 +11,8 @@
   "confidence": "medium",
   "retail_grade": false,
   "history_file": "hardware-history.json",
-  "summary_de": "CHPI 77,3: steigender Preisdruck bei mittlerer Konfidenz. September bleibt der letzte vollstaendig bewertbare Monat; BLS Oktober ist erfasst, Eurostat Oktober noch nicht veroeffentlicht. Retail bleibt L2, aber der aktuelle Geizhals-Wochensnapshot fehlt ohne verbundene Browsersitzung.",
-  "summary_en": "CHPI 77.3: rising price pressure at medium confidence. September remains the latest fully scorable month; October BLS is recorded while October Eurostat is not yet released. Retail remains L2, but the current Geizhals weekly snapshot is missing without a connected browser session.",
+  "summary_de": "CHPI 77,3: steigender Preisdruck bei mittlerer Konfidenz. September bleibt der letzte vollstaendig bewertbare Monat; drei neue AI-Infrastruktur-Signale wurden erfasst. Retail bleibt L2, aber der aktuelle Geizhals-Wochensnapshot fehlt ohne verbundene Browsersitzung.",
+  "summary_en": "CHPI 77.3: rising price pressure at medium confidence. September remains the latest fully scorable month; three new AI-infrastructure signals were recorded. Retail remains L2, but the current Geizhals weekly snapshot is missing without a connected browser session.",
   "purpose_de": "Misst den Preisdruck, den private Kaeufer bei GPUs, CPUs, Arbeitsspeicher und SSDs in den kommenden Wochen und Monaten erwarten koennen.",
   "purpose_en": "Measures the price pressure private buyers may face for GPUs, CPUs, memory and SSDs over the coming weeks and months.",
   "scale": {
@@ -607,6 +607,45 @@
       "interpretation_de": "Fruehes regionales Nachfrage- und Souveraenitaetssignal, aber noch kein Bau- oder Consumer-Preisbeleg.",
       "interpretation_en": "Early regional demand and sovereignty signal, but not yet construction or consumer-price evidence.",
       "source_url": "https://gcore.com/press-releases/gcore-tengriai-ai-data-center-kazakhstan",
+      "grade": "A"
+    },
+    {
+      "id": "hyperscale-michigan-2026-11-19",
+      "date": "2026-11-19",
+      "direction": "demand_up",
+      "title_de": "Michigan-AI-Campus vor erster 10-MW-Inbetriebnahme",
+      "title_en": "Michigan AI campus nears first 10MW commissioning",
+      "reading_de": "Hyperscale Data haelt am Dezemberziel fuer die ersten 10 MW fest; weitere 10 MW sind fuer Ende Maerz 2027 vorgesehen.",
+      "reading_en": "Hyperscale Data maintains its December target for the first 10MW, with another 10MW targeted by the end of March 2027.",
+      "interpretation_de": "Konkretes kurzfristiges Inbetriebnahmesignal, aber kleiner Standort und kein direkter Consumer-Preisbeleg.",
+      "interpretation_en": "Concrete near-term commissioning signal, but a small site and not direct consumer-price evidence.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014587/ex99_1.htm",
+      "grade": "A"
+    },
+    {
+      "id": "ltn-chennai-2026-11-23",
+      "date": "2026-11-23",
+      "direction": "demand_up",
+      "title_de": "Chennai-Cluster erhaelt weiteren B300-Auftrag",
+      "title_en": "Chennai cluster receives another B300 order",
+      "reading_de": "LTN Compute meldet zusaetzliche NVIDIA-B300-GPUs als Teil eines 10.000-GPU-Clusters; Teilmenge und Starttermin sind nicht offengelegt.",
+      "reading_en": "LTN Compute reports additional NVIDIA B300 GPUs as part of a 10,000-GPU cluster; the incremental count and start date are undisclosed.",
+      "interpretation_de": "Direktes Accelerator-Nachfragesignal, aber ohne verifizierten Liefer- oder Betriebsmeilenstein.",
+      "interpretation_en": "Direct accelerator-demand signal, but without a verified delivery or operating milestone.",
+      "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-11-23-larsen-toubro-secures-large-order-for-deploying-ai-cluster",
+      "grade": "A"
+    },
+    {
+      "id": "barahona-2026-11-20",
+      "date": "2026-11-20",
+      "direction": "demand_up",
+      "title_de": "Barahona legt 1-GW-Campusplan offen",
+      "title_en": "Barahona discloses 1GW campus plan",
+      "reading_de": "Das SEC-S-1 beschreibt vier 250-MW-Phasen, aber noch unbestaetigte Landrechte und nicht gestartete Machbarkeits- und Genehmigungsarbeiten.",
+      "reading_en": "The SEC S-1 describes four 250MW phases, but site rights remain unverified and feasibility and permitting work has not started.",
+      "interpretation_de": "Grosses, aber sehr fruehes Pipeline-Signal mit hoher Realisierungsunsicherheit; kein Consumer-Preisbeleg.",
+      "interpretation_en": "Large but very early pipeline signal with high execution uncertainty; not consumer-price evidence.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826008986/alphadig_s1.htm",
       "grade": "A"
     }
   ]
