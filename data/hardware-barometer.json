@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-12-01",
   "version": 2,
   "name_de": "Consumer Hardwarekosten-Druckindex",
   "name_en": "Consumer Hardware Cost Pressure Index",
@@ -323,6 +323,32 @@
     "revision_rate": 0.062
   },
   "weekly_signals": [
+    {
+      "id": "nvidia-israel-2026-11-30",
+      "date": "2026-11-30",
+      "direction": "demand_up",
+      "title_de": "Israel: Ausbau mit mehr als 200.000 GPUs angekuendigt",
+      "title_en": "Israel: buildout of more than 200,000 GPUs announced",
+      "reading_de": "NVIDIA nennt vier Partner und gestaffelte Bereitstellung bis 2030, aber keine konkreten Standorte fuer das Gesamtvorhaben.",
+      "reading_en": "NVIDIA names four partners and phased availability through 2030, but no specific sites for the overall buildout.",
+      "interpretation_de": "Laenderweites Nachfragesignal, kein zusaetzlicher Kartenstandort, Betriebsnachweis oder Consumer-Preisbeleg.",
+      "interpretation_en": "Country-level demand signal, not an additional map site, proof of operations or consumer-price evidence.",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "grade": "A"
+    },
+    {
+      "id": "dell-ai-backlog-2026-11-24",
+      "date": "2026-11-24",
+      "direction": "demand_up",
+      "title_de": "Dell meldet 132,3 Mrd. USD AI-Auftragsbestand",
+      "title_en": "Dell reports USD 132.3bn AI backlog",
+      "reading_de": "Dell meldet fuer Q3 FY2027 60,2 Mrd. USD neue AI-Auftraege und 132,3 Mrd. USD Auftragsbestand zum Quartalsende.",
+      "reading_en": "Dell reports USD 60.2bn in new AI orders and a USD 132.3bn quarter-end backlog for Q3 FY2027.",
+      "interpretation_de": "Unternehmensweites Server-Nachfragesignal; weder Standortinvestition noch direkter Consumer-Preisbeleg.",
+      "interpretation_en": "Company-wide server demand signal, not site investment or direct consumer-price evidence.",
+      "source_url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm",
+      "grade": "A"
+    },
     {
       "id": "geizhals-2026-08-24",
       "date": "2026-08-24",
