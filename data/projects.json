@@ -5471,16 +5471,21 @@
       "record_type": "facility",
       "current_status": "under_construction",
       "realization": "in_progress",
-      "schedule": "on_track",
+      "schedule": "late_unverified",
       "confidence": "high",
       "planned_capacity": "20 MW kritische AI-Compute-Kapazitaet in zwei 10-MW-Stufen; Kunde hat ein Erstangebotsrecht auf weitere 32 MW",
       "investment": "Kein Projekt-CapEx offengelegt; Vertragswert bis ca. 1,2 Mrd. USD ueber 20 Jahre fuer 20 MW, nicht als Standortinvestition gezaehlt",
       "announced": "2026",
       "target_live": "10 MW im Dezember 2026; weitere 10 MW bis Ende Maerz 2027",
       "actual_live": null,
-      "latest_update": "Hyperscale Data meldet die laufende Inbetriebnahme der ersten 10 MW fuer einen Neocloud-Kunden im Dezember 2026. Der Bitcoin-Betrieb endete am 1. September; weitere 10 MW bleiben fuer Maerz 2027 geplant.",
-      "last_checked": "2026-11-23",
+      "latest_update": "Urspruenglich waren alle 20 MW fuer Q4 2026 vorgesehen. Laut November-Mitteilung sind 10 MW fuer Dezember 2026 und weitere 10 MW erst fuer Ende Maerz 2027 vorgesehen. Ein AI-Betriebsnachweis fehlt.",
+      "last_checked": "2026-12-07",
       "history": [
+        {
+          "date": "2026-06-24",
+          "status": "under_construction",
+          "text": "Betreiber meldet begonnenen Umbau und nennt Q4 2026 als Betriebsziel fuer alle 20 MW."
+        },
         {
           "date": "2026-09-01",
           "status": "under_construction",
@@ -5489,10 +5494,17 @@
         {
           "date": "2026-11-19",
           "status": "under_construction",
-          "text": "Erste 10 MW laut SEC-Mitteilung weiterhin fuer Dezember 2026 auf Kurs; zweite 10 MW bis Ende Maerz 2027."
+          "text": "Erste 10 MW fuer Dezember 2026 vorgesehen; zweite 10 MW bis Ende Maerz 2027 und damit spaeter als urspruenglich geplant."
         }
       ],
       "sources": [
+        {
+          "date": "2026-06-24",
+          "grade": "A",
+          "publisher": "U.S. SEC / Hyperscale Data",
+          "title": "Michigan Campus master services agreement and original 20 MW target",
+          "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926007704/ex99_1.htm"
+        },
         {
           "date": "2026-11-19",
           "grade": "A",
