@@ -1,9 +1,9 @@
 {
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-12-10",
   "version": 1,
   "period_start": "2025-09",
-  "period_end": "2026-09",
-  "history_months": 13,
+  "period_end": "2026-10",
+  "history_months": 14,
   "publication_mode": "provisional_backcast",
   "backcast_notice_de": "Die historischen Werte sind ein rueckgerechneter Verlauf mit dem heute verfuegbaren und gegebenenfalls revidierten Datenstand. Sie sind keine archivierten Echtzeit-Prognosen.",
   "backcast_notice_en": "Historical values are a backcast using the data and revisions available today. They are not archived real-time forecasts.",
@@ -21,7 +21,7 @@
       "ai_infrastructure_demand": "Quarter-on-quarter cash PP&E capex change for Amazon, Alphabet, Meta and Microsoft from SEC XBRL filings.",
       "macro_transmission": "EUR cost of one USD from the ECB reference rate."
     },
-    "missing_data_policy": "Raw missing values remain null. BLS computer CPI October 2025 is linearly interpolated only inside the derived six-month calculation and is visibly documented. September 2026 is the latest complete scored month; October Eurostat and BLS releases are not yet available.",
+    "missing_data_policy": "Raw missing values remain null. BLS computer CPI October 2025 is linearly interpolated only inside the derived six-month calculation and is visibly documented. October 2026 is the latest complete scored month. November Eurostat PC HICP and BLS semiconductor PPI are not available in this refresh.",
     "future_model_rule": "After at least 36 monthly observations, compare these fixed thresholds with a rolling percentile model before changing the published method. Any change must be versioned."
   },
   "monthly_series": [
@@ -35,7 +35,7 @@
       "series_code": "CUUR0000SEEE01",
       "source_id": "bls-computer-cpi",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SEEE01?startyear=2025&endyear=2026",
-      "latest_period": "2026-08",
+      "latest_period": "2026-10",
       "observations": [
         {
           "period": "2025-01",
@@ -159,7 +159,7 @@
       "series_code": "PRC_HICP_MINR/M.I25.CP08131.EA20",
       "source_id": "eurostat-hicp-computers",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/3.0/data/dataflow/ESTAT/PRC_HICP_MINR/1.0/M.I25.CP08131.EA20?c%5BTIME_PERIOD%5D=ge%3A2025-01&format=tsv&compress=false",
-      "latest_period": "2026-08",
+      "latest_period": "2026-10",
       "observations": [
         {
           "period": "2025-01",
@@ -268,6 +268,11 @@
         },
         {
           "period": "2026-10",
+          "value": 112.47,
+          "status": "direct_observation"
+        },
+        {
+          "period": "2026-11",
           "value": null,
           "status": "not_released"
         }
@@ -283,7 +288,7 @@
       "series_code": "PCU334413334413",
       "source_id": "bls-semiconductor-ppi",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/PCU334413334413?startyear=2025&endyear=2026",
-      "latest_period": "2026-08",
+      "latest_period": "2026-10",
       "observations": [
         {
           "period": "2025-01",
@@ -406,8 +411,8 @@
       "geography": "Euro area",
       "series_code": "EXR.M.USD.EUR.SP00.A",
       "source_id": "ecb-reference-rates",
-      "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/M.USD.EUR.SP00.A?startPeriod=2025-01&endPeriod=2026-09&format=csvdata",
-      "latest_period": "2026-09",
+      "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/M.USD.EUR.SP00.A?startPeriod=2025-01&endPeriod=2026-11&format=csvdata",
+      "latest_period": "2026-11",
       "observations": [
         {
           "period": "2025-01",
@@ -517,6 +522,11 @@
         {
           "period": "2026-10",
           "value": 1.1201590909090908,
+          "status": "direct_observation"
+        },
+        {
+          "period": "2026-11",
+          "value": 1.1063523809523812,
           "status": "direct_observation"
         }
       ]
@@ -818,6 +828,18 @@
         "ai_infrastructure_demand": 100,
         "macro_transmission": 53.9
       }
+    },
+    {
+      "period": "2026-10",
+      "score": 84.4,
+      "weighted_coverage": 0.895,
+      "confidence": "medium",
+      "components": {
+        "retail_price": 93.9,
+        "upstream_prices": 50.7,
+        "ai_infrastructure_demand": 100,
+        "macro_transmission": 95.1
+      }
     }
   ],
   "current_evidence": [
@@ -825,10 +847,10 @@
       "id": "us_consumer_computers",
       "label_de": "US-Computerpreise",
       "label_en": "US computer prices",
-      "value": 9.23,
+      "value": 8.88,
       "unit_de": "% / 6 Monate",
       "unit_en": "% / 6 months",
-      "period": "2026-09",
+      "period": "2026-10",
       "evidence_type": "direct",
       "source_id": "bls-computer-cpi"
     },
@@ -836,10 +858,10 @@
       "id": "euro_area_personal_computers",
       "label_de": "Euroraum-PC-Preise",
       "label_en": "Euro-area PC prices",
-      "value": 7.27,
+      "value": 8.67,
       "unit_de": "% / 6 Monate",
       "unit_en": "% / 6 months",
-      "period": "2026-09",
+      "period": "2026-10",
       "evidence_type": "direct",
       "source_id": "eurostat-hicp-computers"
     },
@@ -847,10 +869,10 @@
       "id": "semiconductor_producer_prices",
       "label_de": "Halbleiter-Erzeugerpreise",
       "label_en": "Semiconductor producer prices",
-      "value": -4.42,
+      "value": -5.72,
       "unit_de": "% / 6 Monate",
       "unit_en": "% / 6 months",
-      "period": "2026-09",
+      "period": "2026-10",
       "evidence_type": "direct_proxy",
       "source_id": "bls-semiconductor-ppi"
     },
@@ -871,10 +893,10 @@
       "id": "eur_usd_import_cost",
       "label_de": "USD-Kosten in Euro",
       "label_en": "USD cost in euros",
-      "value": 0.39,
+      "value": 4.51,
       "unit_de": "% / 6 Monate",
       "unit_en": "% / 6 months",
-      "period": "2026-09",
+      "period": "2026-10",
       "evidence_type": "direct",
       "source_id": "ecb-reference-rates"
     },
@@ -925,7 +947,7 @@
       "grade": "A",
       "publisher": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
-      "last_checked": "2026-11-16"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "bls-semiconductor-ppi",
@@ -945,8 +967,8 @@
       "id": "ecb-reference-rates",
       "grade": "A",
       "publisher": "European Central Bank",
-      "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
-      "last_checked": "2026-11-09"
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.USD.EUR.SP00.A?startPeriod=2025-01&endPeriod=2026-11&format=csvdata",
+      "last_checked": "2026-12-10"
     },
     {
       "id": "trendforce-memory-pricing",

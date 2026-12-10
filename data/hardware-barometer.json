@@ -1,18 +1,18 @@
 {
-  "snapshot_date": "2026-12-01",
+  "snapshot_date": "2026-12-10",
   "version": 2,
   "name_de": "Consumer Hardwarekosten-Druckindex",
   "name_en": "Consumer Hardware Cost Pressure Index",
   "short_name": "CHPI",
   "status": "rising_pressure",
   "score_type": "provisional_backcast",
-  "score": 77.3,
+  "score": 84.4,
   "weighted_coverage": 0.895,
   "confidence": "medium",
   "retail_grade": false,
   "history_file": "hardware-history.json",
-  "summary_de": "CHPI 77,3: steigender Preisdruck bei mittlerer Konfidenz. September bleibt der letzte vollstaendig bewertbare Monat; drei neue AI-Infrastruktur-Signale wurden erfasst. Retail bleibt L2, aber der aktuelle Geizhals-Wochensnapshot fehlt ohne verbundene Browsersitzung.",
-  "summary_en": "CHPI 77.3: rising price pressure at medium confidence. September remains the latest fully scorable month; three new AI-infrastructure signals were recorded. Retail remains L2, but the current Geizhals weekly snapshot is missing without a connected browser session.",
+  "summary_de": "CHPI 84,4: Oktober ist der letzte vollstaendig bewertbare Monat. Retail bleibt L2; kein neuer vollstaendiger Geizhals-Wochensnapshot.",
+  "summary_en": "CHPI 84.4: October is the latest fully scorable month. Retail remains L2; no new complete Geizhals weekly snapshot.",
   "purpose_de": "Misst den Preisdruck, den private Kaeufer bei GPUs, CPUs, Arbeitsspeicher und SSDs in den kommenden Wochen und Monaten erwarten koennen.",
   "purpose_en": "Measures the price pressure private buyers may face for GPUs, CPUs, memory and SSDs over the coming weeks and months.",
   "scale": {
@@ -64,7 +64,7 @@
   "calculation": {
     "frequency": "monthly_with_weekly_refresh",
     "history_start": "2025-09",
-    "history_end": "2026-08",
+    "history_end": "2026-10",
     "normalization_de": "Bis mindestens 36 Monatswerte vorliegen, verwendet der Backcast feste und nachvollziehbare Schwellen: Verbraucher- und Halbleiterpreise +/-10 Prozent in sechs Monaten, Speicherpreise +/-25 Prozent QoQ, Hyperscaler-Capex +/-20 Prozent QoQ und EUR-Kosten eines USD +/-5 Prozent in sechs Monaten werden linear auf 0 bis 100 abgebildet und dort begrenzt.",
     "normalization_en": "Until at least 36 monthly observations exist, the backcast uses fixed transparent thresholds: consumer and semiconductor prices +/-10 percent over six months, memory prices +/-25 percent QoQ, hyperscaler capex +/-20 percent QoQ and the euro cost of one USD +/-5 percent over six months are mapped linearly to 0-100 and capped.",
     "aggregation_de": "Summe aus Gewicht mal Quellenabdeckung mal Teilindex, geteilt durch die wirksam abgedeckten Gewichte. Die 89,5 Prozent Abdeckung und der fehlende Verfuegbarkeitsbaustein bleiben sichtbar; der Wert wird nicht als Retail-Grade ausgegeben.",
@@ -79,7 +79,7 @@
       "label_en": "Observed consumer prices",
       "weight": 0.35,
       "coverage": 1,
-      "current_score": 91.2,
+      "current_score": 93.9,
       "status": "tracked",
       "definition_de": "Der aktuelle Score verwendet weiterhin den gleichgewichteten Sechsmonats-Preistrend von BLS und Eurostat. Der 365-Tage-Geizhals-Backfill fuer 40 feste MPNs ist nun gegen 13 selbst archivierte Wochen kalibriert; 6,2 % der 387 vergleichbaren Preise weichen um mehr als 5 % ab. Direkte Retail-Gewichtung folgt erst nach Erreichen von L3.",
       "definition_en": "The current score continues to use the equal-weight six-month BLS and Eurostat price trend. The 365-day Geizhals backfill for 40 fixed MPNs is now calibrated against 13 self-archived weeks; 6.2% of 387 comparable prices differ by more than 5%. Direct retail weighting starts only after L3 is reached."
@@ -101,7 +101,7 @@
       "label_en": "Upstream memory & manufacturing",
       "weight": 0.25,
       "coverage": 0.9,
-      "current_score": 54,
+      "current_score": 50.7,
       "status": "tracked",
       "definition_de": "Gleichgewichteter Mix aus dem amtlichen BLS-Erzeugerpreisindex fuer Halbleiter und quartalsweisen DRAM-/NAND-Vertragspreis-Mittelpunkten von TrendForce. Forecasts und breitere Speicherklassen werden als Proxy markiert.",
       "definition_en": "Equal-weight mix of the official BLS producer-price index for semiconductors and quarterly DRAM/NAND contract-price midpoints from TrendForce. Forecasts and broader memory categories are marked as proxies."
@@ -123,7 +123,7 @@
       "label_en": "FX, trade & product cycle",
       "weight": 0.15,
       "coverage": 1,
-      "current_score": 53.9,
+      "current_score": 95.1,
       "status": "tracked",
       "definition_de": "Sechsmonatsveraenderung der Eurokosten eines US-Dollars auf Basis des monatlichen ECB-Referenzkurses. Zoelle, Steuern und Produktzyklen bleiben sichtbare Kontrollluecken und Guardrails.",
       "definition_en": "Six-month change in the euro cost of one U.S. dollar based on the monthly ECB reference rate. Tariffs, taxes and product cycles remain visible control gaps and guardrails."
@@ -242,7 +242,7 @@
       "title": "HICP ECOICOP v2 monthly index for personal computers",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
       "use_for": "Direkt beobachteter Personal-Computer-Preisindex fuer den Euroraum",
-      "last_checked": "2026-11-16"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "bls-semiconductor-ppi",
@@ -267,9 +267,9 @@
       "grade": "A",
       "publisher": "European Central Bank",
       "title": "Monthly US dollar / euro reference rate",
-      "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.USD.EUR.SP00.A?startPeriod=2025-01&endPeriod=2026-11&format=csvdata",
       "use_for": "Wechselkursbedingter Importkostendruck fuer in USD gehandelte Hardware",
-      "last_checked": "2026-11-09"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "geizhals-public-price-history",
