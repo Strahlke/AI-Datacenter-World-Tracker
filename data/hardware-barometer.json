@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-10",
+  "snapshot_date": "2026-12-15",
   "version": 2,
   "name_de": "Consumer Hardwarekosten-Druckindex",
   "name_en": "Consumer Hardware Cost Pressure Index",
@@ -11,8 +11,8 @@
   "confidence": "medium",
   "retail_grade": false,
   "history_file": "hardware-history.json",
-  "summary_de": "CHPI 84,4: Oktober ist der letzte vollstaendig bewertbare Monat. Alle vier Geizhals-Warenkoerbe wurden am 10. Dezember erfasst (40 Produkte, 39 mit Preis). Retail bleibt L2.",
-  "summary_en": "CHPI 84.4: October is the latest fully scorable month. All four Geizhals baskets were observed on December 10 (40 products, 39 with a price). Retail remains L2.",
+  "summary_de": "CHPI 84,4: Oktober ist der letzte vollstaendig bewertbare Monat. Alle vier Geizhals-Warenkoerbe wurden am 10. Dezember erfasst (40 Produkte, 39 mit Preis). Retail bleibt L2. US-Novemberdaten liegen vor; der Eurostat-PC-Index fuer November fehlt noch.",
+  "summary_en": "CHPI 84.4: October is the latest fully scorable month. All four Geizhals baskets were observed on December 10 (40 products, 39 with a price). Retail remains L2. November US data are available; November Eurostat PC HICP is still missing.",
   "purpose_de": "Misst den Preisdruck, den private Kaeufer bei GPUs, CPUs, Arbeitsspeicher und SSDs in den kommenden Wochen und Monaten erwarten koennen.",
   "purpose_en": "Measures the price pressure private buyers may face for GPUs, CPUs, memory and SSDs over the coming weeks and months.",
   "scale": {
@@ -233,7 +233,7 @@
       "title": "How BLS measures price change for computers and peripherals",
       "url": "https://www.bls.gov/cpi/factsheets/personal-computers.htm",
       "use_for": "Qualitaetsbereinigter offizieller Kontrollindex fuer Computerpreise",
-      "last_checked": "2026-11-16"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "eurostat-hicp-computers",
@@ -242,7 +242,7 @@
       "title": "HICP ECOICOP v2 monthly index for personal computers",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
       "use_for": "Direkt beobachteter Personal-Computer-Preisindex fuer den Euroraum",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "bls-semiconductor-ppi",
@@ -251,7 +251,7 @@
       "title": "PPI industry series: Semiconductor and related device manufacturing",
       "url": "https://www.bls.gov/ppi/data-retrieval-guide/home.htm",
       "use_for": "Amtlicher breiter Upstream-Preisproxy fuer die Halbleiterfertigung",
-      "last_checked": "2026-11-16"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "sec-xbrl-companyfacts",

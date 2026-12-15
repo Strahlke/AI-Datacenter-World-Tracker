@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-10",
+  "snapshot_date": "2026-12-15",
   "version": 1,
   "period_start": "2025-09",
   "period_end": "2026-10",
@@ -21,7 +21,7 @@
       "ai_infrastructure_demand": "Quarter-on-quarter cash PP&E capex change for Amazon, Alphabet, Meta and Microsoft from SEC XBRL filings.",
       "macro_transmission": "EUR cost of one USD from the ECB reference rate."
     },
-    "missing_data_policy": "Raw missing values remain null. BLS computer CPI October 2025 is linearly interpolated only inside the derived six-month calculation and is visibly documented. October 2026 is the latest complete scored month. November Eurostat PC HICP and BLS semiconductor PPI are not available in this refresh.",
+    "missing_data_policy": "Raw missing values remain null. BLS computer CPI October 2025 is linearly interpolated only inside the derived six-month calculation and is visibly documented. October 2026 is the latest complete scored month. November Eurostat PC HICP is not available; November BLS CPI and preliminary PPI have been recorded.",
     "future_model_rule": "After at least 36 monthly observations, compare these fixed thresholds with a rolling percentile model before changing the published method. Any change must be versioned."
   },
   "monthly_series": [
@@ -35,7 +35,7 @@
       "series_code": "CUUR0000SEEE01",
       "source_id": "bls-computer-cpi",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SEEE01?startyear=2025&endyear=2026",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "observations": [
         {
           "period": "2025-01",
@@ -145,6 +145,11 @@
         {
           "period": "2026-10",
           "value": 38.761,
+          "status": "direct_observation"
+        },
+        {
+          "period": "2026-11",
+          "value": 37.778,
           "status": "direct_observation"
         }
       ]
@@ -288,7 +293,7 @@
       "series_code": "PCU334413334413",
       "source_id": "bls-semiconductor-ppi",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/PCU334413334413?startyear=2025&endyear=2026",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "observations": [
         {
           "period": "2025-01",
@@ -383,7 +388,7 @@
         {
           "period": "2026-07",
           "value": 29.067,
-          "status": "preliminary"
+          "status": "direct_observation"
         },
         {
           "period": "2026-08",
@@ -392,12 +397,17 @@
         },
         {
           "period": "2026-09",
-          "value": 28.81,
+          "value": 28.803,
           "status": "preliminary"
         },
         {
           "period": "2026-10",
-          "value": 28.852,
+          "value": 28.843,
+          "status": "preliminary"
+        },
+        {
+          "period": "2026-11",
+          "value": 29.868,
           "status": "preliminary"
         }
       ]
@@ -869,7 +879,7 @@
       "id": "semiconductor_producer_prices",
       "label_de": "Halbleiter-Erzeugerpreise",
       "label_en": "Semiconductor producer prices",
-      "value": -5.72,
+      "value": -5.75,
       "unit_de": "% / 6 Monate",
       "unit_en": "% / 6 months",
       "period": "2026-10",
@@ -940,21 +950,21 @@
       "grade": "A",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/cpi/factsheets/personal-computers.htm",
-      "last_checked": "2026-11-16"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "eurostat-hicp-computers",
       "grade": "A",
       "publisher": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/hicp/information-data",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "bls-semiconductor-ppi",
       "grade": "A",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ppi/data-retrieval-guide/home.htm",
-      "last_checked": "2026-11-16"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "sec-xbrl-companyfacts",
